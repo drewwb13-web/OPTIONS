@@ -207,6 +207,22 @@ Per XSP spread that is about +$12.62 to +$27.77 a month at base cost. The worst 
 
 The first G2 forward trade was voided because pre-edit code opened an SPX 5-wide spread and the close job priced it as an XSP 1-wide. The wing width now comes from the logged strikes, and a mismatch voids the trade.
 
+## Restore after the PC failure (2026-11-26 to 2026-11-28)
+
+- The Windows SSD failed and the local project folder was lost (OneDrive had stopped syncing). 128 files were recovered from the old Claude Code session history (2026-10-27 to 2026-11-07), including the whole live core stack. Data and ledgers were not recoverable.
+- **GATE 1 (blended fills) cannot run:** the record's "realistic" rows blend next-day fills before 2010-06-07 with a 15:40 ET near-close decision after, built from NQ 1-minute data (`nq_1min_deep_v2.csv`) that was lost. Those rows are **RECORDED, NOT RE-VERIFIED**.
+- **GATE 1b passed:** with next-day fills everywhere, the recovered engine and an independent rebuild take identical positions on all 6,947 days (same 154 / 180 trades) and agree to 0.0013 pts/yr once both charge the same costs. Next-day-only results, data to 2026-10-20: core 0.30 QLD 12.24% / -41.45% (1999+), 17.90% / -41.45% (2010-06-07+). Buy and hold reproduces exactly.
+- **Known conservative bias:** the verified engine charges QQQ's 0.20% expense on top of prices that are already net of it (about 0.1-0.2 pts/yr). Kept unchanged; no trade differs.
+- **Execution matters:** deciding at 15:40 ET (recorded 12.94% / -35.26%) vs a day late (12.24% / -41.45%) is about 6 points of drawdown. The live 14:40 CT alert uses the near-close decision with live quotes.
+- Paper system restarted at the 2026-11-27 close (opening rows only). The options-data books (G2, G4/B5/QV2 gamma checks, midterm LEAPS) are paused: CBOE's free feed now refuses automated requests, and spoofing it is not allowed.
+
+## F57 follow-through day (FTD) re-entry (2026-11-28): LOSES
+
+- O'Neil/IBD rule, pre-registered in `RULES_FTD.md`: correction >= 8% below the 63-day high; day 1 = first up close after the low; the low must hold; FTD = day 4-7 close up >= 1.25% (or 1.7%) on higher volume than the day before. Real volume from 1984 (Nasdaq), 1970 (S&P 500), 1999 (QQQ).
+- Event study: after a Nasdaq FTD the market was higher 3 months later 70% of the time, but 59% failed (closed below the rally low). Against random up days inside corrections, FTDs ranked 2.3% (needed 95%).
+- Buying back at 1x on FTDs while the core is OUT, $5,000 at dial 0.30, next-day fills: since 1999 $82,071 (10.63%/yr, worst -63%) vs plain core $98,267 (11.35%/yr, worst -41%); since 1984 $437,840 vs $613,367. Worse on return and Sharpe in both halves. A labelled fix for a peak-reset flaw still loses ($94,304 vs $98,267; rank 0.9%).
+- Verdict: not used. FTDs stay information only.
+
 ## Queue after F23
 
 - F26 stock momentum (M1-M4), pre-registered in `RULES_F26.md`. It needs survivorship-free stock data, so it runs only after a data purchase.
