@@ -223,6 +223,11 @@ The first G2 forward trade was voided because pre-edit code opened an SPX 5-wide
 - Buying back at 1x on FTDs while the core is OUT, $5,000 at dial 0.30, next-day fills: since 1999 $82,071 (10.63%/yr, worst -63%) vs plain core $98,267 (11.35%/yr, worst -41%); since 1984 $437,840 vs $613,367. Worse on return and Sharpe in both halves. A labelled fix for a peak-reset flaw still loses ($94,304 vs $98,267; rank 0.9%).
 - Verdict: not used. FTDs stay information only.
 
+**F57 follow-ups (2026-11-30 to 2026-12-01):**
+- Data audit (R5): every series traces to a named free download (Yahoo, BLS, Ken French); repeat downloads match to the cent; the NYSE calendar is exact (9/11, Sandy and other closures correctly missing); volume behaves like real data (the day after Thanksgiving is lower in 56 of 57 years). Yahoo has three bad S&P 500 volume days (2011 filler values, 2018-02-20, 2023-05-24); none touches an FTD result. Volume levels differ from TradingView's by source, but the higher/lower direction matched every day checked.
+- Any day vs a dip (S&P 500 since 1970, 30-session hold): any day +1.04%, a random up day in an 8% dip +1.13%, an FTD +0.38%.
+- "Day 4 or later" (R6), chosen after viewing 2020-2026 charts, so tested on unseen 1970-2019 with days 4-15 and a reset after day 15: 61 trades, 49% won, -0.13% average, -$399 on $5,000 per trade, rank 14.7% vs random up days (needed 95%); any day +0.97%. **FAILS.** 2020-2026 (already seen): 8 trades, 6 won, +$2,446; holding SPY from 2020-01-02 turned $5,000 into $12,406 with dividends. As a core re-entry, 1999-2019: plain core 0.30 $31,024 / -41%; with day 4-15 buy-backs $17,683 / -70%; with day 4-7 buy-backs $24,328 / -55%.
+
 ## Queue after F23
 
 - F26 stock momentum (M1-M4), pre-registered in `RULES_F26.md`. It needs survivorship-free stock data, so it runs only after a data purchase.
