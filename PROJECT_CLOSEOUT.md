@@ -228,6 +228,16 @@ The first G2 forward trade was voided because pre-edit code opened an SPX 5-wide
 - Any day vs a dip (S&P 500 since 1970, 30-session hold): any day +1.04%, a random up day in an 8% dip +1.13%, an FTD +0.38%.
 - "Day 4 or later" (R6), chosen after viewing 2020-2026 charts, so tested on unseen 1970-2019 with days 4-15 and a reset after day 15: 61 trades, 49% won, -0.13% average, -$399 on $5,000 per trade, rank 14.7% vs random up days (needed 95%); any day +0.97%. **FAILS.** 2020-2026 (already seen): 8 trades, 6 won, +$2,446; holding SPY from 2020-01-02 turned $5,000 into $12,406 with dividends. As a core re-entry, 1999-2019: plain core 0.30 $31,024 / -41%; with day 4-15 buy-backs $17,683 / -70%; with day 4-7 buy-backs $24,328 / -55%.
 
+## R7: video study, track record and dynamic-market study (2026-12-01)
+
+- Second-source check with FRED: S&P 500 closes match on 2,510 of 2,512 days; the Nasdaq matches exactly since 2010 (small differences in the 1980s and 2000-2004).
+- Video "Figuring Out Money", recorded 2026-11-30: 39 claims checked against 39 distinct frames: 26 true, 5 partly true, 4 false (oil spikes before "pretty much all" bear markets: 1 of 8; "S&P down 49% in 2022": it was 25.4%, the 49% was the semiconductor fund; oil's 12-month change "over 100%": peak +81%; SMH "in a bear market every year since 2018": not 2019, 2021, 2023), 4 not checkable with free data.
+- His rules, tested his way: two hold (the biggest up days come in bear markets; a falling Nasdaq 10-day average means higher volatility); two have some support with many false alarms (staples beating the S&P; energy leading: 9 signals since 2000, next-year S&P -0.8% vs +7.8%); the rest show no edge or too few cases.
+- Track record, 124 videos (2025-12-02 to 2026-12-01): only 8 firm dated calls; right 4/8 after a week, 3/7 after a month, 5/6 after 3 months, about what "always up" scored that year. His "bull strong / bear strong" labels predicted volatility, not direction (next 3 months -0.35% after "bull strong", +3.36% after "bear strong").
+- 12-month rate of change as a rule, real QQQ since 2000: $5,000 -> $144,347 vs $79,440 for the core, but worse than the core since 2020 and over the last 5 years. **Not yet verified on identical fills and costs (queued as R8).**
+- Walk-forward "switch each year to the recent winner", 1976-2026: 11.8%/yr vs 13.4% for always using the core (Sharpe 0.60 vs 0.67). **Fails.**
+- Data note: Yahoo's evening S&P 500 volume is a first estimate (2026-11-30 went from 4.57B to 6.78B overnight), so a live volume rule at the close uses unfinished numbers.
+
 ## Queue after F23
 
 - F26 stock momentum (M1-M4), pre-registered in `RULES_F26.md`. It needs survivorship-free stock data, so it runs only after a data purchase.
