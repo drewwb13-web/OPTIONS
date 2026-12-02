@@ -238,6 +238,23 @@ The first G2 forward trade was voided because pre-edit code opened an SPX 5-wide
 - Walk-forward "switch each year to the recent winner", 1976-2026: 11.8%/yr vs 13.4% for always using the core (Sharpe 0.60 vs 0.67). **Fails.**
 - Data note: Yahoo's evening S&P 500 volume is a first estimate (2026-11-30 went from 4.57B to 6.78B overnight), so a live volume rule at the close uses unfinished numbers.
 
+## R8: the 12-month rate of change, verified on the same footing (2026-12-01)
+
+Same fills (next-day), dial, route, costs and cash rate for every row.
+
+| Rule | QQQ 1999+ | S&P 500 1976+ |
+|---|---|---|
+| Core (200-day band) | 11.09%/yr, Sharpe 0.56, $5,000 -> $82,777 | 9.33%, 0.52, $467,837 |
+| 12-month change > 0 | 13.56%, 0.61, $149,200 | 10.88%, 0.57, $962,009 |
+| Core OR 12-month says in | 14.23%, 0.63, $174,487 | 12.17%, 0.61, $1,729,525 |
+
+- **Passed the pre-registered bar** (beats the core on return and Sharpe in both series, >= 50% of rolling 3-year windows): "12-month change > 0" and "core OR 12-month". Information only: the T-bill version (47% of QQQ windows) and "both must agree" (lower return).
+- The edge is not one crash. It comes from choppy years when the 200-day rule whipsawed: 2005 (+27 points), 2010 (+23), 2016 (+20), 2011 (+17). 2008-09 went the other way (core +40.9% in 2009 vs +14.5%).
+- **Weak spot:** since 2020 the core is better (17.6% vs 16.7% a year; worst drop -30.8% vs -37.6%). The 12-month rule left late in 2022 and came back late in 2023. It wins every January start from 2001 to 2015 and none from 2016 to 2023.
+- The idea has independent support: 12-month time-series momentum is a long-documented effect in published research, so this is not a pattern found by searching.
+- Correction to R7: days matching all 10 of today's conditions form 12 separate episodes; counted once each, the next 30 sessions averaged +1.76% (9 of 11 up), not -0.27%.
+- 2026-12-01: the rules disagree. The core is OUT; the 12-month rule is IN (QQQ +8.7% over 12 months).
+
 ## Queue after F23
 
 - F26 stock momentum (M1-M4), pre-registered in `RULES_F26.md`. It needs survivorship-free stock data, so it runs only after a data purchase.
