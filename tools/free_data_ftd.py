@@ -3,9 +3,9 @@ r"""FREE-DATA FOLLOW-THROUGH-DAY (FTD) STUDY - research only, paper only, never 
 
 WHAT IT DOES (one run, free sources only, no paid feeds, no sign-up needed for the core study)
   1. Writes RULES_FTD_DREW.md FIRST, before any data is downloaded (pre-registration).
-  2. Downloads daily open/high/low/close/volume from Yahoo's public chart endpoint, the same
-     endpoint the live scripts already use: S&P 500 (^GSPC), SPY, Nasdaq Composite (^IXIC), QQQ,
-     plus VIX, 10-year and 3-month yields, the dollar index and oil for context. Dates are
+  2. Downloads daily open/high/low/close/volume from Yahoo's public chart endpoint: S&P 500 (^GSPC), SPY, Nasdaq Composite (^IXIC), QQQ,
+     plus VIX, 10-year and 3-month yields, the dollar index and oil for context, with an honest
+     client name in every request (never a fake browser header). Dates are
      converted to the exchange's own time zone (America/New_York), so a bar carries the same
      date TradingView shows (no UTC one-day shift). Every series is guarded: enough rows,
      genuinely daily spacing, real volume.
@@ -91,14 +91,9 @@ CAUSES = {
 }
 NOV_TABLE_FROM = "2026-10-28"
 
-# Yahoo: reuse the live scripts' exact request headers when this file sits next to them, so this
-# study adds no new access method. Otherwise use a plain, honest client name.
-try:
-    sys.path.insert(0, HERE)
-    from daily_brief_v2 import UA as _UA          # noqa: E402
-    UA = dict(_UA)
-except Exception:
-    UA = {"User-Agent": "free-ftd-research/1.0 (personal research script)"}
+# Yahoo: research downloads use an honest client name (project rule: never fake browser
+# headers). If Yahoo refuses it, the run stops and reports the refusal instead of working around it.
+UA = {"User-Agent": "trading-research/1.0 (personal research script)"}
 
 
 
