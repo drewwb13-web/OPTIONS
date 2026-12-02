@@ -255,6 +255,14 @@ Same fills (next-day), dial, route, costs and cash rate for every row.
 - Correction to R7: days matching all 10 of today's conditions form 12 separate episodes; counted once each, the next 30 sessions averaged +1.76% (9 of 11 up), not -0.27%.
 - 2026-12-01: the rules disagree. The core is OUT; the 12-month rule is IN (QQQ +8.7% over 12 months).
 
+## R9-R10 (2026-12-02)
+
+- **Channel study, 50-video sample** (every video Dec 2025 - mid-April 2026, then one about every 3.5 weeks to 11-27): facts 85% true, 13% partly, 2% false (893 checkable claims). Direction calls right 47.6% after 21 sessions vs 60.7% for "always up"; his index "down" calls right 5 of 17 (the index rose +1.85% on average in the following month). His volatility observations hold (after a -3% S&P day, a +2% day within 10 sessions 64% vs 20% normally; VVIX above 110 came before wider daily ranges, 1.73% vs 1.25%). None of his direction rules passed; "tight bands lead to big moves" was backwards.
+- **Overnight box (Instagram reel), 47 days of free Yahoo NQ data only:** tap rates reproduce (upper-half open reached the overnight high 81.0% vs his 80.8%). One MNQ, after costs: 46 trades, 63% won, +$3,055.50, worst drop -$366.50, beat 99.4% of random-direction runs. **Not a keeper yet:** too few days; years of free Dukascopy minute data are downloading.
+- **Volatility caps on the core** (QQQ 2007+): plain core 14.93% / -41.5% / Sharpe 0.673; cap at 1.0x while VVIX > 110: 13.01% / -39.8% / 0.634 (costs about 2 points a year); cap for 10 sessions after a -3% S&P day: 14.89% / -41.5% / 0.682 (helps only after 2016). **Neither is a keeper.**
+- **Weather switch** (12-month rule after 3+ core switches in 12 months, else the core): QQQ since 2000-12-19 15.64% vs 12.18% core and 15.33% 12-month (Sharpe 0.696 vs 0.596 / 0.672); S&P 500 since 1976 9.76% vs 10.88% for the 12-month rule, and since 2016 10.43% vs 11.80% for the core. **Not a keeper.**
+- Live downloads now use an honest client name (Yahoo accepted it). Paper books "12-month > 0" and "core OR 12-month" opened 2026-12-02 at QQQ $666.26, 94% invested; the core is out.
+
 ## Queue after F23
 
 - F26 stock momentum (M1-M4), pre-registered in `RULES_F26.md`. It needs survivorship-free stock data, so it runs only after a data purchase.
