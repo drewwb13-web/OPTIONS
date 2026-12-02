@@ -219,7 +219,10 @@ def bls_cpi(cache_path, first_year=1970):
     for vals in cache.values():
         for y, p, v in vals:
             if p.startswith("M") and p != "M13":
-                rows[pd.Timestamp(int(y), int(p[1:]), 1)] = float(v)
+                try:                      # BLS marks missing months with "-" (e.g. Oct 2025)
+                    rows[pd.Timestamp(int(y), int(p[1:]), 1)] = float(v)
+                except (TypeError, ValueError):
+                    continue
     return pd.Series(rows).sort_index() if rows else None
 
 
