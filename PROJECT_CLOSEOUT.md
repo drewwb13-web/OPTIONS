@@ -263,6 +263,13 @@ Same fills (next-day), dial, route, costs and cash rate for every row.
 - **Weather switch** (12-month rule after 3+ core switches in 12 months, else the core): QQQ since 2000-12-19 15.64% vs 12.18% core and 15.33% 12-month (Sharpe 0.696 vs 0.596 / 0.672); S&P 500 since 1976 9.76% vs 10.88% for the 12-month rule, and since 2016 10.43% vs 11.80% for the core. **Not a keeper.**
 - Live downloads now use an honest client name (Yahoo accepted it). Paper books "12-month > 0" and "core OR 12-month" opened 2026-12-02 at QQQ $666.26, 94% invested; the core is out.
 
+## R11 and the overnight box on 12 years (2026-12-03)
+
+- **His scenarios scored his way** (50-video sample): 68 "if X then Y" scenarios plus 86 calls. 52 triggered, 44% reached the target. 25 were tradable (had a stop): 12 wins, 5 stopped, 8 timed out, +4.71 R in total (+0.19 R a trade). That beat 92.9% of same-geometry random runs (needed 95%), and the hit rate was below random dates (44% vs 53%). **Not proven.**
+- **Layers** (102 tests listed in advance, strict bar 99.951%): his calls were right 56% when they agreed with the core and 36% when they disagreed (rank 91.6%, not passed); a confluence score of his signals did not predict 1 or 4 weeks. The 10 tests that passed are all about volatility, none about direction (e.g. VIX3M/VIX below 1.0 came before a much more volatile next week).
+- **Overnight box, Dukascopy Nasdaq-100 CFD 1-minute, 2014-10-27 to 2026-12-01** (3,789 days, checked against Yahoo NQ=F on 47 shared days): box levels really are reached more often than random levels at the same distance (overnight high after an upper-half open 85.0% vs 74.9%; overnight low after a lower-half open 76.0% vs 60.9%). **The trade loses:** one MNQ, after costs, -$6,251.89 over 3,107 trades, worst drop -$12,481.60; lost every year 2014-2024; +$5,614.39 over the last 2 years; 82.7% vs random-direction trades (needed 95%). **Not a keeper.** The earlier +$3,055.50 on 47 days came from this recent good stretch.
+- Forward jobs (information only): a daily check of his new videos, and a Sunday forecast card that scores itself.
+
 ## Queue after F23
 
 - F26 stock momentum (M1-M4), pre-registered in `RULES_F26.md`. It needs survivorship-free stock data, so it runs only after a data purchase.
