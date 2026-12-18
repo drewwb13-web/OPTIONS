@@ -92,6 +92,14 @@ Phone alerts via ntfy.sh; the topic lives only in the user env var NTFY_TOPIC.
 - core_position.json now says PAPER, real money off, dial 0.30, cash-QLD, 0 shares, $5,000 cash
   (old file kept as reports\core_position_before_2026-12-18.json.bak). No real order has ever been placed.
 - Paper books ($5,000 each): core (OUT since it opened Nov 27); "12-month change > 0" and "core OR
-  12-month" (opened Dec 2 at QQQ $666.26, 94% invested). Open items: idle cash earns no interest in
-  the ledgers, and the 12-month books' +$6.65 at the Dec 17 close does not match a hand check (about
-  -$8 with no trade since Dec 2).
+  12-month" (opened Dec 2 at QQQ $666.26, 94% invested). Fixed 2026-12-18: idle cash now earns the
+  T-bill rate, and books trade only on a 0.25x change (before, they re-set to target every close;
+  corrected by add-only ledger rows). At the Dec 17 close: core $5,011.75, both 12-month books $5,009.36.
+- Desktop buttons (2026-12-18): "CORE - Today's answer" imports the 2:40 PM job's code (matched all 7
+  values of the Dec 17 run; refuses on bad data) and "CORE - Backtest & files" (backtest, folder
+  C:\TRADING\core_strategy with STRATEGY_CORE.md and CLAUDE.md, Claude Code, backup to the internal
+  Seagate E: and OneDrive). Open: engine\fetch_data.py still sends a browser-style User-Agent.
+- Backtest 1999-03-10 to 2026-12-17 (next-day fills, costs, T-bill cash), per year / worst drop /
+  $5,000 ->: core 0.30 11.25% / -41.45% / $96,521; core 0.25 10.27% / -40.04% / $75,582; 12-month
+  change > 0 12.92% / -39.93% / $145,918; core OR 12-month 13.54% / -41.91% / $169,981; buy and hold
+  QQQ 10.38% / -82.96% / $77,636. Core 0.30 to 2026-10-20 still reproduces 12.24% / -41.45%.
