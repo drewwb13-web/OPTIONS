@@ -308,6 +308,12 @@ Same fills (next-day), dial, route, costs and cash rate for every row.
 - **R23 (NQ, Drew's answers):** the candle rule (wick clear of the last 3 candles, body 60%, close beyond the last 2 opposite candles) takes 12 of Drew's 14 keeps and none of his skips. Layers (a new account per break of structure until fair price, up to 5): V1 (1 NQ, 25 / 37.5) -$634.08 over 189 trades on 27 NQ=F days (Nov 9 - Dec 17), beat 74.9% of random runs (needed 98%); Nov 9-20 -$1,697.76, Nov 23 - Dec 17 +$1,063.68. V4 (swing stop, fair-price target) -$15,641.95. Both lose on ES. **Not an edge.** Frozen as version 1 for the forward paper test from 2026-12-21; verdict no earlier than 2027-03-19.
 - **Course 1:** Ray Dalio, "How The Economic Machine Works" (2013), an economics explainer, not a trading course. "Rates rising = get out" failed everywhere. "Debt growing faster than income = get out" gave QQQ 12.48% / -30.46% but trailed buy and hold in the second half and failed on the S&P (7.56% vs 9.03%). Neither beats core OR 12-month. Logged in research\courses\LIBRARY.md.
 
+## Volatility rule on top of the core (2026-12-18): FAIL, and NQ day trading paused
+
+- NQ day trading paused by Drew, 2026-12-18 (jobs APEX_NQF_DAILY and APEX_DREW_WEEKLY off; nothing deleted).
+- 22 tests written in advance (VIX above 20 / 25 / 30 with cap at 1x, half leverage or all SGOV; QQQ 60-day movement above 20% / 25% with cap at 1x; on core 0.30 and core OR 12-month), QQQ 2000-03-08 to 2026-12-17 and the S&P 500 1990+: **0 of 22 pass.** The core's worst drop (-41.45%, July 2015 to June 2016) began with VIX at 11.95; high VIX lasts into the rebound (2020: VIX above 20 to cash saved 20.5 points down and missed 69.5 points of the rebound). Closest: VIX above 20, half leverage, on core OR 12-month: 11.83% / -32.23% vs 13.87% / -41.91%, but it cost 4.47 points a year in the second half and 3.34 on the S&P, and beat 87.2% of random shifts (needed 99.77%).
+- Decision: core OR 12-month (0.30) is the main answer on the button; the plain core stays as the comparison book.
+
 ## Queue after F23
 
 - F26 stock momentum (M1-M4), pre-registered in `RULES_F26.md`. It needs survivorship-free stock data, so it runs only after a data purchase.
