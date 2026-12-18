@@ -82,3 +82,16 @@ Phone alerts via ntfy.sh; the topic lives only in the user env var NTFY_TOPIC.
 - Expense-ratio values used per fund.
 - The full forward log and paper books since October 2026 (lost; may be rebuilt from data and must be
   labelled "reconstructed").
+
+## Live status check (2026-12-18)
+- The daily 2:40 PM CT job reads WORK\recovered\core_config_v3.py (line 26 TARGET_VOL = 0.30, line 27
+  ROUTE = "CASH-QLD", file dated 2026-11-02); daily_brief_v2.py loads v3 first; the 0.25 file (Oct 31)
+  is kept only as a record. Drew confirmed 0.30 ("I want the best outcome").
+- With dial 0.30: QLD starts when QQQ's 60-day movement falls below 30% (leverage above 1x) and is 100%
+  QLD at 15% or less (the 2x cap).
+- core_position.json now says PAPER, real money off, dial 0.30, cash-QLD, 0 shares, $5,000 cash
+  (old file kept as reports\core_position_before_2026-12-18.json.bak). No real order has ever been placed.
+- Paper books ($5,000 each): core (OUT since it opened Nov 27); "12-month change > 0" and "core OR
+  12-month" (opened Dec 2 at QQQ $666.26, 94% invested). Open items: idle cash earns no interest in
+  the ledgers, and the 12-month books' +$6.65 at the Dec 17 close does not match a hand check (about
+  -$8 with no trade since Dec 2).
