@@ -355,6 +355,16 @@ Same fills (next-day), dial, route, costs and cash rate for every row.
   - With +5 points of win chance, Drew's plan makes +$183 per eval, still the best.
   - Eval trade sizes at coin flips: 25/38 passes 27.4%; stop 49 / target 38 (win twice in a row) 31.9%; 5 MNQ 50/100 19.2%.
   - A $150 green day on 3 MNQ needs 26 points ($150.54 after commissions).
+- **Round NEXT3 (2026-12-19):**
+  - Tradeify allows group trading between accounts you own (no opposite directions). A Flex green day is $100 profit on 25K and $150 on 50K.
+  - **Rule A + Drew's plan, every account taking every signal: PASS, candidate only (CFD, 2020-12 to 2026-12).** 25K, 15 evals a month, no new evals while 5 funded accounts are live:
+    - 25/38 eval: +$1,153 a month at $90 (+$692 at $135), beat 1,000 of 1,000 coin-flip runs;
+    - 49/38 eval: +$1,043 a month;
+    - 25K at 40 a month: +$2,129; 50K at 40 a month with a second firm: +$7,448.
+  - Catches: 44 of 73 months lost money; a drop of up to $18,438 (bottom 2026-09); the last 12 months lost $5,577; CFD prices only; accounts win and lose together.
+  - **Structure-break rule (as written from Drew's words): FAIL.** It matched 1 of Drew's 11 KEEP marks and 4 of the trader's 31 trades, so the wording was too strict. 100 toward before 50 against: 31.6% of the trades that hit one side (break-even 33.3%).
+  - Account audit and Databento not done. The files are not on the PC yet. The key goes in a Windows user environment variable that Drew sets himself, per the PC's CLAUDE.md, not in a .env file.
+  - Next: Drew's layering by distance. R23 displacements 100+ points from fair go to funded accounts (50/100), under 100 go to evals (25/38); windows of the first 1.5 h vs the first 2.5 h.
 
 ## Queue after F23
 
