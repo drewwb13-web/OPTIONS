@@ -374,6 +374,16 @@ Same fills (next-day), dial, route, costs and cash rate for every row.
   - Cloud reading:
     - NQ roughly doubled in price since 2021, so a fixed 50-point stop now sits inside normal swings. Stops and targets should scale with rule A's noise band, with MNQ count setting the dollars.
     - With an edge, many small trades beat one big one; with none, one big trade is best. Example (same 50/100 trade, 45% wins, 25K rules, 6 months): 1 NQ +$334 per eval vs 2 MNQ +$1,125; with coin flips all sizes lose about the same.
+- **Round NEXT5 (2026-12-19):**
+  - The rule A account tests already scaled stops to today's price. Rule A's move against the trade grew from a median of 8 points (2015) to 57 (2026), but stayed 0.37-0.62x the noise band. **The cloud's "fixed 50-point stop" explanation was wrong:** 2026 trades simply went against more often (the 2026 buffer stop was 0.37x the band, against 0.45x in 2021, when that trade won 90%).
+  - **Scaled plan: FAIL.** Picked on 2014-2020: stop 0.5x band, target 2x stop, $200 risk. 2020-2026: +$1,908 a month, but it beat only 94.9% of coin flips (bar 97.5%) and lost $13,770 in 2026.
+    - Boom and bust: the money came from 2018 (+$217k) and 2023 (+$116k); 6 of 12 years lost; nothing paid out since early 2025.
+    - Drew's plan with the same stops: +$411 a month, 9 of 12 years up, 2026 -$4,448.
+  - **R23 eval trade on unseen 2014-2020:** 44.7% of 206 trades (8:31-10:00 CT, 20-99 points from fair, 25/38), against break-even 40.5% and random minutes 35.9%. 2020-2026 was 42.0% of 1,609. Suggestive, not proof.
+  - Firms, with the Part 2 plan: Topstep 50K +$638 per eval, Tradeify 50K +$575, Lucid 50K +$214 (third-party figures). Apex not run. Every firm loses in 2026, with 46-54 of 73 months losing; the firm changes the size, not the shape.
+  - **Pivot (cloud reading):**
+    - NQ trends. Rule A still made +12.00 points a trade in 2026, but its money comes in bursts and its trades need room, which prop rules punish.
+    - Next: measure rule A as designed. Run the same rule unchanged on markets that do not move together (ES, gold, crude, 10-year note, euro) to steady it and add signals. Fit an account only after that. Test R23 as an eval-only plan on the side.
 
 ## Queue after F23
 
