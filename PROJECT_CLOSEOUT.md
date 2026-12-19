@@ -342,6 +342,19 @@ Same fills (next-day), dial, route, costs and cash rate for every row.
   - **Drew's fixed trades on rule A entries PASS the pre-set bar (CFD only):** 25K, 2020-2026, +$150.93 an account at $90 (+$105.93 at $135), 1.31 of 10 paid, beat 100% of 1,000 coin-flip runs (coin flips about +$52), and positive in the early years. But rule A gives about 0.9 signals a day, so buying 15 evals a month loses $836 a month. Buying only when fewer than 2 accounts are alive made about +$300 a month (found after looking).
   - Rule A's own exits sized to the drawdown: FAIL (25K -$89.51, 50K -$47.84, 92.3% vs 98.3%). GEX below 0: no real difference for rule A. Databento needs a key on Drew's PC.
   - **Drew's displacement, in his words (2026-12-19):** not body size; a close beyond the wicks of the last consolidation (4-6 or more bars) that breaks the last higher low (short) or lower high (long). Target 100 / stop 50. R23 (3-candle window, 60% body) is not this. The trader's last entry, 11:00 ET, is 10:00 CT, while tests ran to 10:30 CT.
+- **Drew's account plan, final wording (2026-12-19):**
+  - Eval 25K: 1 NQ, $500 risk / $750 target.
+  - Funded day 1: 1 NQ, $1,000 risk / $2,000 target, to build the buffer.
+  - Then 3 MNQ, $150 / $150, one try a day (a loss is fine), until 4 more green days.
+  - Withdraw half, and keep running the account.
+  - As many accounts and firms as possible: money a month = evals x average $ per eval.
+- **Cloud check of the funded plans (coin flips, 25K Flex, 6 months per funded account, every payout counted):**
+  - Drew's buffer plan: 33.1% reach a first payout, $527 paid out per funded account, +$55 per eval at $90.
+  - 5 MNQ 50/100 to $1,900, or 1 NQ 25/50 to $1,900: about 22.5% paid, $376-$385, +$13 to +$16.
+  - No buffer (3 MNQ 1:1 from day 1): 71% paid but a $117 first payout, $358 in total, +$8.
+  - With +5 points of win chance, Drew's plan makes +$183 per eval, still the best.
+  - Eval trade sizes at coin flips: 25/38 passes 27.4%; stop 49 / target 38 (win twice in a row) 31.9%; 5 MNQ 50/100 19.2%.
+  - A $150 green day on 3 MNQ needs 26 points ($150.54 after commissions).
 
 ## Queue after F23
 
