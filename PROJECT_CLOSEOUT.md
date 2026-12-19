@@ -365,6 +365,15 @@ Same fills (next-day), dial, route, costs and cash rate for every row.
   - **Structure-break rule (as written from Drew's words): FAIL.** It matched 1 of Drew's 11 KEEP marks and 4 of the trader's 31 trades, so the wording was too strict. 100 toward before 50 against: 31.6% of the trades that hit one side (break-even 33.3%).
   - Account audit and Databento not done. The files are not on the PC yet. The key goes in a Windows user environment variable that Drew sets himself, per the PC's CLAUDE.md, not in a .env file.
   - Next: Drew's layering by distance. R23 displacements 100+ points from fair go to funded accounts (50/100), under 100 go to evals (25/38); windows of the first 1.5 h vs the first 2.5 h.
+- **Round NEXT4 (2026-12-19):**
+  - Drew's layering by distance did not pass the gate.
+    - Eval side (20-99 points from fair, 25/38): 42.0% (8:31-10:00 CT) and 40.8% (to 11:00), against break-even 39.7% (40.5% after commission) and random minutes 38.3% / 38.7%. Real NQ=F 51.5% (34 trades); the ES file 36.7% (98).
+    - Funded side (100+ points, 50/100): 29.0% / 28.8%, below 33.3% and below random minutes (29.9% / 29.7%). The full test was not run.
+  - Rule A plan details: the -$18,438 drop is the main setting (25K, 15 a month, work the 5 first), March 2025 to September 2026. 25K 40 a month: +$2,129 a month, -$30,938 drop; with a second firm +$3,129 / -$49,127; 50K 40 a month with a second firm +$7,448 / -$73,330. 35-45 of 73 months lost money.
+  - Why 2026 lost: rule A still made +12.00 points a trade (+15.34 before) and eval pass held (21.7% vs 21.8%). The $2,000 trade (fixed 50/100) won 7 of 31 in 2026 vs 56.8% before.
+  - Cloud reading:
+    - NQ roughly doubled in price since 2021, so a fixed 50-point stop now sits inside normal swings. Stops and targets should scale with rule A's noise band, with MNQ count setting the dollars.
+    - With an edge, many small trades beat one big one; with none, one big trade is best. Example (same 50/100 trade, 45% wins, 25K rules, 6 months): 1 NQ +$334 per eval vs 2 MNQ +$1,125; with coin flips all sizes lose about the same.
 
 ## Queue after F23
 
