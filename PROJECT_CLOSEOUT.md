@@ -337,6 +337,11 @@ Same fills (next-day), dial, route, costs and cash rate for every row.
   - Data quotes (not bought): Databento pay per GB (exact cost shown before paying); FirstRate NQ 1-minute from 2008 about $299 (third-party listing); PortaraCQG by quote; Barchart with membership.
   - Gamma: GEX below 0 at the previous close (about 10% of days) has about twice the normal daily range, with the afternoon moving more than the morning. R23 did +0.2 to +5.5 points better on those days, found after looking.
   - Diagnosis: the direction. Betting on a return to the fair price is at or below a coin flip, while rule A, which goes with the move, beats random.
+- **Round NEXT2 (2026-12-19):**
+  - Diagnosis corrected: R23 entries point neither way. 38 toward before 25 against happened 39.2% of the time vs 40.6% for 38 away (2020-2026 CFD); random minutes gave 38.1% / 40.4%. 100 toward before 50 against: 28.6% (break-even 33.3%). The typical trade ran +24 in favour before the stop and -39 against before the target. The trader's 18 shared trades: his exits +87.75 points vs ours -12.5. No clear skip rule, so 2a was not run.
+  - **Drew's fixed trades on rule A entries PASS the pre-set bar (CFD only):** 25K, 2020-2026, +$150.93 an account at $90 (+$105.93 at $135), 1.31 of 10 paid, beat 100% of 1,000 coin-flip runs (coin flips about +$52), and positive in the early years. But rule A gives about 0.9 signals a day, so buying 15 evals a month loses $836 a month. Buying only when fewer than 2 accounts are alive made about +$300 a month (found after looking).
+  - Rule A's own exits sized to the drawdown: FAIL (25K -$89.51, 50K -$47.84, 92.3% vs 98.3%). GEX below 0: no real difference for rule A. Databento needs a key on Drew's PC.
+  - **Drew's displacement, in his words (2026-12-19):** not body size; a close beyond the wicks of the last consolidation (4-6 or more bars) that breaks the last higher low (short) or lower high (long). Target 100 / stop 50. R23 (3-candle window, 60% body) is not this. The trader's last entry, 11:00 ET, is 10:00 CT, while tests ran to 10:30 CT.
 
 ## Queue after F23
 
