@@ -321,6 +321,14 @@ Same fills (next-day), dial, route, costs and cash rate for every row.
 - Candidates, today's dollars, 2014-12-10 to 2026-12-04 (Dukascopy CFD), after costs: **A, noise-area intraday momentum (Zarattini, Aziz & Barbon 2024): +11.9 points a trade, beat 100% of random runs, both halves positive (+12,610 / +19,635 points), profit in 12 of 13 calendar years; Tradeify 50K, 50% consistency, Flex, 1 MNQ (picked on 2014-2020): +$883 per account and 43% paid in 2020-2026, median first payout after 111 trading days; random-direction trades on the same account +$2.52. PASS, but only a candidate**: CFD prices with no real volume (VWAP approximate), only 11 trades on real futures, and most of the 12 years predate the paper, so its authors saw them. B, 5-minute opening range: +5.9 points, 98.7% vs 98.75% needed, -$147 per account, FAIL. C, last half hour: -2.1 points, FAIL.
 - **Drew's call (2026-12-19): no forward paper tests.** A backtest on years the rule was never tuned on, with no look-ahead, stands in for paper trading. The rule A forward test and the R23 forward test planned from 2026-12-21 are dropped; the NQ=F 1-minute save stays on as data only.
 - **Why the displacement tests took so few trades:** R23 took 189 trades in 27 days (about 7 a day). The limits came from the rules written from the videos: trade only toward the fair price, no new entries after 10:30 CT, up to 5 per push. The only all-day version (unlimited layering, 61,835 trades over 12 years, about 19 a day, -0.61 points a trade) ran on the R15-R18 code that the Dec 2-4 chart audit showed was wrong. So "every displacement, all day" has never been tested with the fixed R23 candle rule. That test is next.
+- **Drew's account plan (2026-12-19), checked by coin-flip simulation on the Tradeify Select 25K rules pasted 2026-12-07:**
+  - Plan: eval 1 NQ, $500 risk, $750 target, 50% consistency. Funded first trade 1 NQ, $1,000 risk, $2,000 target. Then $150 1:1 trades on 3-5 MNQ until 5 winning days. Withdraw half; 90% split; about $90 an account.
+  - The 37.5-point target nets $744.24 after the $5.76 commission, so two wins total $1,488.48, short of $1,500. 38 points fixes it.
+  - Random trades: eval pass 28.3%; funded first trade 33.2%; 9.4% of accounts paid (1 in 10.7); average payout $879. That is -$8 an account at $90 and -$53 at $135; break-even is 10.2% paid.
+  - 3 of 10 paid needs about 55% wins on both the 25/38 and 50/100 trades.
+  - R23 won about 76 of 189 at 25/37.5 (40%, estimated from its total), which is the coin-flip rate.
+  - Drew's real ES file (45 days) has been in every test since R20.
+  - Drew's displacement skip rule: under 20 points from the fair price.
 
 ## Queue after F23
 
