@@ -329,6 +329,14 @@ Same fills (next-day), dial, route, costs and cash rate for every row.
   - R23 won about 76 of 189 at 25/37.5 (40%, estimated from its total), which is the coin-flip rate.
   - Drew's real ES file (45 days) has been in every test since R20.
   - Drew's displacement skip rule: under 20 points from the fair price.
+- **Round result (2026-12-19), Drew's plan on R23: FAIL, all 8 versions.**
+  - Calculator check: eval pass 27.55% (the cloud's 28.3% wrongly applied the funded-only +$100 lock in the eval; corrected cloud rerun 27.61%). Coin flips come out about +$52 an account at $90 when every later payout counts.
+  - Judge years 2020-12 to 2026-12 (CFD): -$21.51 to +$22.23 an account at $90, so $30-$74 worse than coin flips. Every version loses at $135. 0.6-0.9 of 10 accounts paid. All 5 same-day accounts unpaid 71-94% of the time. Best version beat 58.8% of random runs (bar 99.4%); in layers, random directions paid more. Pick years had +$229 an account in one version, which fell to -$21.51 in the judge years. Most versions lose on NQ=F (28 days) and the ES file (45 days).
+  - Video trader: no dated real-money results in his transcripts, only payout claims. On the 14 days he showed trades: +388.5 points for him vs -500 for R23, from his bigger targets on winners and R23 taking about 2.5 times as many trades.
+  - Rule A: +11.10 points a trade since the paper went public (May 2024; beat random 94.7% in 2.5 years). Next-bar fills +11.84 (+$868 an account, 50K). Band-only stop +12.66 (+$736). Same trades on NQ=F as on the CFD on the 3 shared days.
+  - Data quotes (not bought): Databento pay per GB (exact cost shown before paying); FirstRate NQ 1-minute from 2008 about $299 (third-party listing); PortaraCQG by quote; Barchart with membership.
+  - Gamma: GEX below 0 at the previous close (about 10% of days) has about twice the normal daily range, with the afternoon moving more than the morning. R23 did +0.2 to +5.5 points better on those days, found after looking.
+  - Diagnosis: the direction. Betting on a return to the fair price is at or below a coin flip, while rule A, which goes with the move, beats random.
 
 ## Queue after F23
 
