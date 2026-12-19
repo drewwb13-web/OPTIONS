@@ -314,6 +314,12 @@ Same fills (next-day), dial, route, costs and cash rate for every row.
 - 22 tests written in advance (VIX above 20 / 25 / 30 with cap at 1x, half leverage or all SGOV; QQQ 60-day movement above 20% / 25% with cap at 1x; on core 0.30 and core OR 12-month), QQQ 2000-03-08 to 2026-12-17 and the S&P 500 1990+: **0 of 22 pass.** The core's worst drop (-41.45%, July 2015 to June 2016) began with VIX at 11.95; high VIX lasts into the rebound (2020: VIX above 20 to cash saved 20.5 points down and missed 69.5 points of the rebound). Closest: VIX above 20, half leverage, on core OR 12-month: 11.83% / -32.23% vs 13.87% / -41.91%, but it cost 4.47 points a year in the second half and 3.34 on the S&P, and beat 87.2% of random shifts (needed 99.77%).
 - Decision: core OR 12-month (0.30) is the main answer on the button; the plain core stays as the comparison book.
 
+## Prop brainstorm (2026-12-19): rule A (noise-area momentum) passes on CFD data
+
+- Tradeify 12-07 rulebook: no monthly or activation fees, news trading allowed; flat time, overnight holding and evaluation time limits are NOT in the rulebook (overnight rule D not run). NQ=F 1-minute save back on (data only).
+- Edge-needed map: on Flex a lost account costs only the fee, so random trades come out about $0 per account; +$500 per account needs about +0.1 to +1 point a trade after costs at 10-40 point swings, about +10 at 160. Every R14-R23 version sits at or below break-even over 12 years. VIX>20 afternoon rule with sizing fixed (today's dollars, share of drawdown): -$152.56 per account 2020-2026, FAIL.
+- Candidates, today's dollars, 2014-12-10 to 2026-12-04 (Dukascopy CFD), after costs: **A, noise-area intraday momentum (Zarattini, Aziz & Barbon 2024): +11.9 points a trade, beat 100% of random runs, both halves positive (+12,610 / +19,635 points), profit in 12 of 13 calendar years; Tradeify 50K, 50% consistency, Flex, 1 MNQ (picked on 2014-2020): +$883 per account and 43% paid in 2020-2026, median first payout after 111 trading days; random-direction trades on the same account +$2.52. PASS, but only a candidate**: CFD prices with no real volume (VWAP approximate), only 11 trades on real futures, and most of the 12 years predate the paper, so its authors saw them. B, 5-minute opening range: +5.9 points, 98.7% vs 98.75% needed, -$147 per account, FAIL. C, last half hour: -2.1 points, FAIL.
+
 ## Queue after F23
 
 - F26 stock momentum (M1-M4), pre-registered in `RULES_F26.md`. It needs survivorship-free stock data, so it runs only after a data purchase.
