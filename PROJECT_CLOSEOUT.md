@@ -424,6 +424,31 @@ Same fills (next-day), dial, route, costs and cash rate for every row.
     - **Tradeify:** moving a trader to live closes all Sim Funded and evaluation accounts. Only funded accounts with at least 1 payout move to Elite Live. Tradeify reviews after 4 payouts from one account, and the move is automatic at $80,000 in total payouts.
     - **Vest:** sources conflict on US residents. One report says Vest's General Terms (2026-10-06) list the United States as prohibited.
     - **Meaning:** the NEXT8 model runs 5 funded accounts for 6 years with no move to live, so +$2,332 and +$1,395 a month are best cases. The next round models the full cycle: churn until the move, then the live account or a decline, then start over or rotate firms. Every decision uses the worst timing for the move.
+- **Round NEXT9 (2026-12-20), the firms' official rules, real NQ, judged 2020-12-04 to 2026-12-17:**
+  - **Rules confirmed on the firms' own pages:**
+    - Topstep: a call-up closes all Express accounts, and only one Live account is allowed. From 2026-12-17 the trader chooses Live or a final payout. The drawdown resets to $0 after a payout. The 50K payout cap is $2,000 ($5,000 is the 150K cap). At most 5 new Combines a month.
+    - Tradeify: the consistency rule is 40%. Its guides put the move to live at 10 payouts in total, or 3 from one account, at Tradeify's choice.
+    - Vest: dropped, because no official sentence about US residents could be found.
+  - **Effect of the official rules (worst call-up case):**
+    - Topstep 50K at fixed 3 MNQ: +$280 a month (NEXT8 showed +$2,273). With the official rules but no move to live: +$1,212.
+    - Tradeify: -$1,094 a month, so dropped. Its live rules are not published, so live was counted as $0.
+  - **Stress (+1 point and 1 minute late):**
+    - Fixed 3 MNQ: +$587 a month, 2026 +$13,048. Passes the keeper rule.
+    - Volatility sizing: +$287 a month, 2026 -$2,877. Fails.
+    - Worse fills showing more money means the prop result is mostly the timing of blow-ups and call-ups.
+  - **Payback and drops:**
+    - 27% of start months were ahead after 6 months (median -$1,991), and 51% after 12 months.
+    - Worst drop -$18,016 (2023-07 to 2026-03), with 41 months without a new high. 2024 and 2025 paid nothing.
+    - Skipping 20% of entries: median +$394 a month. A resting safety stop lost money in every version.
+  - **$6,000 a month:**
+    - The 2014-2020 pick (7 Topstep-like firms at 5 MNQ) lost -$858 a month on 2020-2026. Worst drop -$139,132; it beat only 38.5% of coin flips.
+    - Own account: about 18 MNQ for +$6,930 a month, with a worst drop near -$105,000. Keeping that drop to 30% takes about $350,000.
+  - **Alert tool built:** a Pine script that only draws and alerts, plus a trade-by-trade comparison script. The engine shows 13 trades and +1,561.75 points for 2026-11-18 to 2026-12-17. In 2026: 1.74 alerts a day (max 8), and no action on 42% of days. TradingView cannot send orders to Topstep; the TopstepX Trade Copier does that.
+  - **Count:** 50 prop versions have been judged on 2020-2026.
+  - **Cloud reading:**
+    - Per dollar that could be lost, the own account beats the Topstep plan. Own account at 3 MNQ under stress: about +$1,155 a month for a worst drop of about -$17,500. Topstep: +$280 to +$587 for -$18,016.
+    - Two things to check before parking prop: the zero payouts in 2024-2025 (rule A made money in both years), and the call-up's final-payout option (as a fixed policy, with no hindsight).
+    - Next: judge with a block bootstrap instead of one historical path; build the own-account plan, including rule A stacked on the core; find the cheapest alert setup.
 
 ## Queue after F23
 
