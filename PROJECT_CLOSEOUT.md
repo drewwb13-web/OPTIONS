@@ -395,6 +395,18 @@ Same fills (next-day), dial, route, costs and cash rate for every row.
   - **R23 eval-only plan: FAIL** (-$82 per eval, 71 of 73 months losing, 0.1% of coin flips beaten). It passed only 6.9% of evals, which contradicts its 42% trade win rate, so this needs an explanation.
   - Own account: the report's "11 MNQ / $258,000 for $6,000 a month" does not match its own +$445 and $23,100 per MNQ (13.5 MNQ, about $312,000), so a check is pending.
   - Multi-market (Part 2) not run: the Dukascopy downloads are slow. Next: real CME futures from Databento (outright contracts only, one contract per day chosen from prior-day volume, no spreads, no stitching within a day), then rule A and the prop results on real prices.
+- **Round NEXT7 (2026-12-20), real CME futures (Databento, GLBX.MDP3 1-minute, most-traded contract per day from prior-day volume, no spreads; about $102.75 of data, inside the free credit per Claude Code; Drew's ES file matches 100% on 60,765 shared minutes):**
+  - **Rule A on real NQ is confirmed:** +$455 a month at 1 MNQ (2014-12 to 2026-12; CFD showed +$437). Worst drop -$4,831 (CFD -$6,829). 2026 +$5,695 to 12-04.
+  - **More markets: FAIL.** After costs only NQ and ES make money; gold is about flat; crude, the 10-year and the euro lose (costs are 28-34% of the noise band). The 6-market portfolio: -$72,165 in 2020-2026 and -$19,996 in 2026.
+  - **Prop on real NQ: FAIL against the bar (97.5%).** 3 MNQ, picked on 2014-2020, 2020-2026:
+    - Tradeify 25K +$655 a month (96.8%, 2026 -$2,607);
+    - Tradeify 50K +$691 (90.7%, 2026 +$10,121);
+    - Topstep 50K +$1,231 (85.4%, 2026 +$12,801);
+    - both 50Ks together +$1,922 a month (2026 +$22,922).
+    - Last round's CFD best (+$1,947, 1 MNQ) is +$599 (85%) on real prices.
+  - Own account: $6,000 a month needs about $200,000-$212,000 (worst drop at or under 30%).
+  - The R23 eval-only failure was the plan, not a bug: about 2 trades a day per eval. First signal only: 25.9% pass.
+  - **Cloud reading:** the edge is real but the 50K container is small for rule A's normal losing streaks at 3 MNQ, and 15 evals a month per firm can outrun 5 funded slots. Next: split luck from edge in the prop results, buy evals only to refill funded slots, size by volatility (as in the paper and the core), and look for fixed (non-trailing) drawdown accounts.
 
 ## Queue after F23
 
