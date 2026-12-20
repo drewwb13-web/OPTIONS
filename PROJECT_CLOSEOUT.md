@@ -418,6 +418,12 @@ Same fills (next-day), dial, route, costs and cash rate for every row.
     - Elite Trader Funding static 50K lost in 2014-2020; Phidias' static $650 is too small.
   - **Adding ES: no.** Both lose on the same day 39.8% of the time (about 28% if they moved independently). In an own account it adds +$107 a month but deepens the worst drop to -$8,343.
   - **Cloud reading:** about 10 prop versions of rule A have now been tried, so 98.7% is strong but not airtight. It is credible because rule A is proven on real futures and the fix removes a plain waste rather than tweaking the signal. Next: stress tests (+1/+2 points, 1 minute late, list prices), the official rule checks (copy trading, scaling, Vest for US residents), then a TradingView chart tool checked trade by trade against the engine.
+  - **Cloud rule check (2026-12-20, from web search of the firms' help pages; the cloud could not open the pages, so the next round must confirm the official text):**
+    - **Topstep:** a call-up to a Live Funded Account closes all open Express Funded Accounts, and only one Live account is allowed. Its FAQ says a trader can decline. From 2026-12-17 the call-up offers a choice between the Live account and a payout instead.
+    - **Topstep payouts:** 5 winning days of $150+, then up to 50% of the balance. The cap per payout on 50K is $2,000 on one official page and $5,000 on another. The Maximum Loss Limit resets to $0 after a payout. Price for 50K: $49 a month plus $149 activation, or $95 a month with no activation fee (since 2026-04-28).
+    - **Tradeify:** moving a trader to live closes all Sim Funded and evaluation accounts. Only funded accounts with at least 1 payout move to Elite Live. Tradeify reviews after 4 payouts from one account, and the move is automatic at $80,000 in total payouts.
+    - **Vest:** sources conflict on US residents. One report says Vest's General Terms (2026-10-06) list the United States as prohibited.
+    - **Meaning:** the NEXT8 model runs 5 funded accounts for 6 years with no move to live, so +$2,332 and +$1,395 a month are best cases. The next round models the full cycle: churn until the move, then the live account or a decline, then start over or rotate firms. Every decision uses the worst timing for the move.
 
 ## Queue after F23
 
