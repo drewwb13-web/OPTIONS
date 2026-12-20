@@ -384,6 +384,17 @@ Same fills (next-day), dial, route, costs and cash rate for every row.
   - **Pivot (cloud reading):**
     - NQ trends. Rule A still made +12.00 points a trade in 2026, but its money comes in bursts and its trades need room, which prop rules punish.
     - Next: measure rule A as designed. Run the same rule unchanged on markets that do not move together (ES, gold, crude, 10-year note, euro) to steady it and add signals. Fit an account only after that. Test R23 as an eval-only plan on the side.
+- **Round NEXT6 (2026-12-20), 1 MNQ, today's dollars, after costs, Dukascopy CFD:**
+  - **Rule A as designed (own exits), NQ 2014-12 to 2026-12:** +$445 a month, up in every full year, 2026 +$5,135. Worst drop -$6,930 (2020-03-17 to 2020-06-10). Longest time without a new high 542 days (2025-04 to 2026-10). About $23,100 per MNQ to keep the worst drop at or under 30%, so about $52,000 per $1,000 a month. Real NQ=F: 11 trades (+$326).
+  - **Prop, rule A as designed at 1 MNQ, 2020-12 to 2026-12: the best prop result so far.**
+    - Tradeify 50K: +$1,947 a month, 100% of coin flips beaten, 2026 +$20,259.
+    - Topstep 50K: +$1,657, 100%, 2026 +$22,112.
+    - Topstep 100K and 150K lose overall at 1 MNQ (monthly fees, slow to reach the target).
+    - Sizing so the worst drop fits the drawdown gives 0 contracts at every size.
+  - Correction to NEXT3: with a hard limit of 5 funded accounts, the main result is +$877 a month (not +$1,153), and 2026 is -$2,387.
+  - **R23 eval-only plan: FAIL** (-$82 per eval, 71 of 73 months losing, 0.1% of coin flips beaten). It passed only 6.9% of evals, which contradicts its 42% trade win rate, so this needs an explanation.
+  - Own account: the report's "11 MNQ / $258,000 for $6,000 a month" does not match its own +$445 and $23,100 per MNQ (13.5 MNQ, about $312,000), so a check is pending.
+  - Multi-market (Part 2) not run: the Dukascopy downloads are slow. Next: real CME futures from Databento (outright contracts only, one contract per day chosen from prior-day volume, no spreads, no stitching within a day), then rule A and the prop results on real prices.
 
 ## Queue after F23
 
