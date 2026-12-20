@@ -407,6 +407,17 @@ Same fills (next-day), dial, route, costs and cash rate for every row.
   - Own account: $6,000 a month needs about $200,000-$212,000 (worst drop at or under 30%).
   - The R23 eval-only failure was the plan, not a bug: about 2 trades a day per eval. First signal only: 25.9% pass.
   - **Cloud reading:** the edge is real but the 50K container is small for rule A's normal losing streaks at 3 MNQ, and 15 evals a month per firm can outrun 5 funded slots. Next: split luck from edge in the prop results, buy evals only to refill funded slots, size by volatility (as in the paper and the core), and look for fixed (non-trailing) drawdown accounts.
+- **Round NEXT8 (2026-12-20), real NQ, picked on 2014-2020, judged 2020-12-04 to 2026-12-17, after costs, today's dollars (Drew confirmed no Databento charge):**
+  - Luck vs edge: on coin flips, Tradeify's rules lose -$245 to -$738 a month, and Topstep's earn +$317 / +$491 at 2-3 MNQ. Rule A adds about $370-$1,800 a month over coin flips. Funded accounts almost always end at the drawdown, after 12-47 trading days. At 15 evals a month, 82 passed accounts never got a funded slot.
+  - **Fix: buy an eval only when funded + evals running < 5 + N (N = 3 picked), base 3 MNQ with volatility sizing 0.5x-2x.**
+    - Topstep 50K: +$2,332 a month, 98.7% of coin flips, 2026 +$27,838, worst drop -$6,157. PASS.
+    - Tradeify 50K: +$1,395, 97.6%, 2026 +$28,148, worst drop -$21,066. PASS, just.
+    - Vest 50K (drawdown fixed; each profit claim restores the $3,000 cushion): +$3,203, 99.9%, 2026 +$43,698, worst drop -$37,773. PASS with big doubts: NQ prices stand in for its Nasdaq-100 index product, its spread is not published, and the claim level was assumed.
+    - Buying fewer evals did most of the work. Both picks sat at the largest setting allowed.
+    - Volatility sizing does worse in an own account (+$667 vs +$926 a month at base 2), so keep fixed size there.
+    - Elite Trader Funding static 50K lost in 2014-2020; Phidias' static $650 is too small.
+  - **Adding ES: no.** Both lose on the same day 39.8% of the time (about 28% if they moved independently). In an own account it adds +$107 a month but deepens the worst drop to -$8,343.
+  - **Cloud reading:** about 10 prop versions of rule A have now been tried, so 98.7% is strong but not airtight. It is credible because rule A is proven on real futures and the fix removes a plain waste rather than tweaking the signal. Next: stress tests (+1/+2 points, 1 minute late, list prices), the official rule checks (copy trading, scaling, Vest for US residents), then a TradingView chart tool checked trade by trade against the engine.
 
 ## Queue after F23
 
