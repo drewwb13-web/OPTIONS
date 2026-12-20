@@ -449,6 +449,34 @@ Same fills (next-day), dial, route, costs and cash rate for every row.
     - Per dollar that could be lost, the own account beats the Topstep plan. Own account at 3 MNQ under stress: about +$1,155 a month for a worst drop of about -$17,500. Topstep: +$280 to +$587 for -$18,016.
     - Two things to check before parking prop: the zero payouts in 2024-2025 (rule A made money in both years), and the call-up's final-payout option (as a fixed policy, with no hindsight).
     - Next: judge with a block bootstrap instead of one historical path; build the own-account plan, including rule A stacked on the core; find the cheapest alert setup.
+- **Round NEXT10 (2026-12-20): prop parked, own account and core + rule A measured:**
+  - **"2024 and 2025 paid nothing" is not a bug.** Every account takes the same trades, so they pass together and blow together. At 3 MNQ one normal losing trade costs $600-$1,800, and the median Express account lasted 7 trading days.
+    - Rule A (own account, 3 MNQ, stress) made +$4,302 in 2024.
+    - All of 2025's +$7,135 came from 2025-04-09 (+$13,116); without that day 2025 was -$5,981.
+  - **Topstep call-up choices:**
+    - The final payout is "a percentage of your eligible LFA starting balance". The percentage is not published, so 10% was used for decisions.
+    - "Always Live" was picked on 2014-2020 (+$355 vs +$233 a month).
+    - Being called up costs money under every policy.
+  - **Bootstrap, 1,000 replayed histories of 2020-2026 days:**
+
+    | | Avg a month | Ahead after 6 months | Median drop |
+    |---|---|---|---|
+    | Topstep 50K plan | +$407 | 25% | -$10,799 |
+    | Coin flips | -$1 | 18% | -$15,080 |
+    | Own account, 1 MNQ | +$378 | 80% | -$4,249 |
+
+    The prop keeper rule fails, so prop is parked.
+  - **Own account per MNQ (stress):** +$367 a month (2014-2026), +$385 (2020-2026), +$600 (2026). Worst drop -$5,864 from 2025-04-25 to 2026-01-30, with a new high on 2026-10-16 (about 18 months under water).
+  - **Core + rule A at 0.5 MNQ per $20,000:** 31.4% a year vs 17.2% for the core alone (2020-2026). Worst drop -30.2% vs -34.1%; rule A tends to earn in the core's bad months. Caveats: fractional contracts adjusted daily, and the size was a fallback pick (no mix met the 30% limit on 2014-2020; the core alone dropped 36%).
+  - **$6,000 a month:** about 16 MNQ, needing about $313,000 for a 30% past-worst drop. Reinvesting: from $200K, about half the histories get there within 24 months; from $100K, 6% within 36 months; from $50K or less, none.
+  - **Alert tool:** a 30-minute Pine script that works on TradingView Essential ($12.95 a month, billed annually). Live alerts with CME real-time data cost $19.95 a month; the TopstepX/ProjectX API is $14.50 a month. Broker commissions on micros: NinjaTrader/Tradovate $0.39 per side plus clearing; Optimus $0.25 per side.
+  - **Count:** 51 prop versions judged on 2020-2026 (56 counting every policy row).
+  - **Cloud reading on regimes (Drew asked whether separating regimes, years, the 200-day, VIX or gamma would help):**
+    - Rule A already scales its band to the last 14 days of swings. Compare years in band units (points divided by the band width at entry), not points.
+    - Profits sit in a few huge days, so regime buckets mostly measure luck unless they count episodes, drop the top 3 days, and hold in both halves under a bar set in advance.
+    - Earlier evidence: GEX below 0 made no real difference to rule A (NEXT2, the sign flipped between halves), and 0 of 22 VIX or volatility overlays passed on the core.
+    - The most useful untested split is before vs after the paper went public (May 2024).
+    - A regime may justify a small size tilt (never off), but it cannot fix the capital math: a 20% better edge only cuts $313K to about $260K.
 
 ## Queue after F23
 
