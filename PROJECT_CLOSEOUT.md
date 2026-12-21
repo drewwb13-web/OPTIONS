@@ -519,6 +519,32 @@ Same fills (next-day), dial, route, costs and cash rate for every row.
   - **Next phase (Drew's request): stocks on daily and weekly charts.** The bar is the whole plan: a new idea must raise core + rule A's return at the same or smaller worst drop.
     - Pre-set tests: weekly vs daily trend filter; point-in-time NASDAQ-100 momentum and 52-week-high selection instead of a hindsight "Mag 7"; index additions (published work says the effect has mostly disappeared since 2010); what to hold when the core is out (TLT, GLD or T-bills by 12-month return); correlation regimes as information only.
     - Warning: searching many stock pairs for lead-lag patterns guarantees false hits.
+- **Round NEXT13 (2026-12-21): rule A on the chart, two fixes, stock phase round 1 (per MNQ, stress):**
+  - **Chart:**
+    - The 30-minute script runs as a backtest on TradingView's free plan: 5,000 bars is about 108 trading days. It shows the bands, VWAP, arrows, an "act now" bar and a stats table.
+    - With no 1-minute history, VWAP comes from 30-minute bars. That gives 97.4% identical trades over 2014-2026 and the same money; all 13 trades in the 20-day window match.
+    - The free plan has no active technical alerts and no trade export, so the trades are copied by hand.
+    - Not yet run on TradingView itself. Real-time NQ through Drew's Tradovate link is unconfirmed.
+    - Eval at 1 MNQ in 2026: worst closed day -$728, worst point inside a day -$905, worst 10-day stretch -$1,751.
+  - **Fixes (own-account version 4):**
+    - The 4 dropped days were mistakes (a guard dropped every Friday Dec 26 and Jan 2) and are restored.
+    - The day after an early close now trades, using the early-close day's last price as the previous close.
+    - Results: 2014-2026 +$390 a month (v3 +$373); 2020-2026 +$389 (v3 +$393); 2026 +$606 (v3 +$627). Worst drop -$6,341 (v3 -$5,864).
+    - The new days made +$2,324, and 2018-12-26 alone made +$2,437.
+  - **Quit rule re-run on v4 (same method):** stop at 40, add 0.0399 a trade, score 9.1 now. It fired once in the past, on 2026-01-29, after which rule A made +$8,763 per MNQ through 12-17. The old 39 / 0.0386 setting would have fired twice on v4.
+  - **Stock phase round 1:** the plan to beat (v4) is 31.5% a year with a worst drop of -33.1% (2014-12 to 2026-12, $100K). All 4 tests failed, so 4 stock versions are now judged.
+    - T1, 40-week trend: whole plan 31.3% vs 31.5%.
+    - T2a, 5 momentum stocks: 21.5% vs 17.1% a year but a -57% drop vs -29%, and it beat only 75% of random picks. About 24 members a month have no free data, which flatters it.
+    - T2b, 5 stocks nearest their 52-week high: 9.8% vs 17.1%.
+    - T4, TLT/GLD when out: plan 33.8% vs 34.6%, drop -32.5% vs -30.0%.
+    - T3, index additions: no drift after the add (0.6%-0.9% behind the index a month later). A +1% to +2% run-up before it shows only as a 5-day stand-in, since the free lists lack announcement dates.
+    - T5, correlation (info): a high correlation among the biggest Nasdaq stocks was followed by QQQ +7.2% vs +2.8% over 3 months, but the cut-offs used the whole history.
+  - **Cloud reading:**
+    - Use v4's re-run quit rule: it is the same method on corrected trades, not a choice made to dodge an alarm.
+    - A stop rule that fires at the bottom of a drawdown (2016, 2026) needs a written pause-and-resume step. Pause, keep scoring automatically, and resume when the score falls below 20.
+    - The plan's worst drop (2015-07 to 2016-06) comes from the core running near 2x in calm markets before shocks. Test a risk budget between the core dial and the rule A size, picked on 2014-2020 and judged on 2020-2026.
+    - Run T5 once with past-only cut-offs as a when-out rule, and check whether it is just VIX in disguise.
+    - Drop the momentum sleeve (failed the random test) and the add run-up (no free announcement dates, tiny effect). The stock phase stops if T5 fails.
 
 ## Queue after F23
 
