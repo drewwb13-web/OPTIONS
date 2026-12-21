@@ -499,6 +499,26 @@ Same fills (next-day), dial, route, costs and cash rate for every row.
   - **Cloud reading:**
     - The "fading" check is not fair as run. Cutting 3 days from 2.6 years removes far more than cutting 3 days from 9.4 years. Remove the same share of best days from each side.
     - The research phase is essentially done. What remains before a real-money decision: verify the alert tool on past days, run the 10-day live alert check, choose one broker for both strategies, write a quit rule now (false alarms vs speed), and check how the engine and the Pine script handle early-close days.
+- **Round NEXT12 (2026-12-21): getting ready to run core + rule A (paper only):**
+  - **Not fading (fair cut):** remove the same share of best days from each side. Top 0.5% removed: +0.029 before vs +0.007 after, in band units per trade; a gap that size appears by chance 34% of the time. With the top 1% removed, both sides go below zero. Rule A has always depended on a few big days: the median trade loses in every year 2015-2026, and only 39% of trades win.
+  - **Quit rule (fixed now):** after each trade, score = max(0, score + 0.0386 - that trade's band units). Stop rule A (keep the core) at 39. The score was 6.2 on 2026-12-17.
+    - It fired once on 2014-2026 (2016-09-08), about 0.7 false alarms per 10 years.
+    - If the edge dies, the median time to catch it is 27 months (90% within 62).
+  - **Plan numbers, $100K, at least 1 MNQ:** core + rule A 30.8% a year, worst drop -33.0% (2015-07 to 2016-06), 2014-12 to 2026-12. Core alone: 17.4% and -36.3%. 2020-2026: 30.4% and -30.1%.
+    - The longest time under water was 645 days, and 89% of 12-month windows ended ahead.
+    - Per $10,000 of account: about +$255 a month, with a past worst drop of about -$3,500.
+  - **Broker:** tastytrade confirmed (MNQ $0.75 a side plus $0.30 clearing plus exchange and NFA fees; ETFs $0; one margin account; TradingView orders). Interactive Brokers, TradeStation and Schwab were not confirmed (blocked pages).
+  - **Early closes:** handled correctly by the engine and the Pine script. Rule A skips early-close days and the next day.
+    - Trading those next days would have added +$2,538 per MNQ over 12 years, almost all on 2018-12-26.
+    - Flag: 4 ordinary full days were dropped (2014-12-26, 2015-01-02, 2025-12-26, 2026-01-02).
+  - **Alert prep:** TradingView Essential can export the List of trades. Review zip NEXT12_REVIEW.zip (38 files, no keys or private files).
+  - **Cloud reading:**
+    - Rule A is finished as research. Left: the chart checks (Drew has the free TradingView plan with real-time NQ through Tradovate), the 10-day live check, the cloud code check of the zip, and two small fixes.
+    - The two fixes: explain or fix the 4 dropped days, and trade the day after an early close, since it is a normal full session (as own-account version 4).
+    - Prop firms remain a poor fit: rule A wins rarely but big, and prop rules punish that shape.
+  - **Next phase (Drew's request): stocks on daily and weekly charts.** The bar is the whole plan: a new idea must raise core + rule A's return at the same or smaller worst drop.
+    - Pre-set tests: weekly vs daily trend filter; point-in-time NASDAQ-100 momentum and 52-week-high selection instead of a hindsight "Mag 7"; index additions (published work says the effect has mostly disappeared since 2010); what to hold when the core is out (TLT, GLD or T-bills by 12-month return); correlation regimes as information only.
+    - Warning: searching many stock pairs for lead-lag patterns guarantees false hits.
 
 ## Queue after F23
 
