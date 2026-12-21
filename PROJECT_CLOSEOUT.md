@@ -477,6 +477,28 @@ Same fills (next-day), dial, route, costs and cash rate for every row.
     - Earlier evidence: GEX below 0 made no real difference to rule A (NEXT2, the sign flipped between halves), and 0 of 22 VIX or volatility overlays passed on the core.
     - The most useful untested split is before vs after the paper went public (May 2024).
     - A regime may justify a small size tilt (never off), but it cannot fix the capital math: a 20% better edge only cuts $313K to about $260K.
+- **Round NEXT11 (2026-12-21): does rule A's edge change with the market? (per MNQ, stress)**
+  - **Edge per unit of swing is flat 2014-2026.** Each trade is measured in band units (points divided by that day's noise band). Dollars grew only because the average band went from 17 points in 2015 to 109 in 2025.
+  - **Since the paper (May 2024):** +0.057 band units a trade after vs +0.083 before. A gap that size appears by chance 38% of the time. The range for "after" is -0.049 to +0.152. Without its 3 best days, "after" is +0.007.
+  - **No regime passed the bar set in advance.**
+    - Closest was VIX under 20 vs 20 and over (better in both halves and without the top days, but it beat only 85.5% of random splits; 99% was needed).
+    - GEX on real NQ: no real difference.
+    - Trend: no published reason.
+    - Jobs-report vs FOMC days: spotted after looking, so not acted on.
+  - **What to expect:**
+    - Months starting with VIX under 15: +$250 a month, 41% losing months. VIX 20-30: +$602, 35% losing.
+    - 2024 (calm): +$120 a month, 5 of 12 months losing. 2022 (wild): +$628, 3 of 12 losing.
+    - Losing runs of 4 months happen. Calm 2017 and 2019 came right before 2018 and 2020.
+  - **Core + rule A with whole contracts (0.5 MNQ per $20,000, rounded down, reset monthly), 2020-12 to 2026-12:** 29.4%-31.5% a year with a worst drop of about -30%, vs 17.2% and -34.1% for the core alone. Keep at least 1 MNQ: at $40K, rounding down to 0 MNQ cost rule A's 2026 (-1.2% vs +22.9%).
+  - **Alert check plan:**
+    - Run 10 trading days with alerts on and no trades.
+    - Without the $7 CME add-on the alerts come about 10 minutes late, with the same decisions.
+    - Engine data costs about $0.17 at Databento.
+    - Not yet confirmed: whether TradingView Essential can export the trade list to CSV.
+  - **Counts:** own-account versions 3, prop versions 51. Nothing new was judged.
+  - **Cloud reading:**
+    - The "fading" check is not fair as run. Cutting 3 days from 2.6 years removes far more than cutting 3 days from 9.4 years. Remove the same share of best days from each side.
+    - The research phase is essentially done. What remains before a real-money decision: verify the alert tool on past days, run the 10-day live alert check, choose one broker for both strategies, write a quit rule now (false alarms vs speed), and check how the engine and the Pine script handle early-close days.
 
 ## Queue after F23
 
