@@ -561,6 +561,35 @@ Same fills (next-day), dial, route, costs and cash rate for every row.
     - Both are judged inside a 36-setting risk-budget grid, picked on 2014-2020 and judged on 2020-2026.
     - T5's bar is raised to 99%, since it is the 5th stock version.
   - **Counts:** own-account 4 (versions 5 and 6 pending), stock 4 (T5 pending), prop 51.
+- **Round NEXT14 (2026-12-21): chart kit, cost of being late, quit rule, risk budget, T5 (per MNQ, stress):**
+  - **Chart check kit:**
+    - 14 trades from 2026-11-18 to 12-18, +1,731 points before costs. The chart version (VWAP from 30-minute bars) and the engine agree on all 14.
+    - The engine rolled to NQH2027 on 12-16. On 12-15 March closed 266.25 points above December.
+    - Rule A loses in 40% of months and wins 39% of trades. About 39 months of live results would be needed to prove its average.
+  - **Being late:** acting 10 minutes late (as on a delayed chart) made +$409 a month vs +$390 at 1 minute late (2014-2026). The differences are within noise: being late is harmless, not helpful.
+  - **Quit rule (final):** add 0.0399 a trade; at 40, pause rule A (the core continues) but keep scoring its signals; resume below 20.
+    - In 2026 it would have paused rule A from 01-29 to 10-16 and skipped +$6,085 per MNQ, about $42 a month over 12 years.
+    - A backup scorer on free Yahoo minutes matched 8 of the engine's 10 December trades.
+  - **Risk budget, 36 settings, picked on 2014-12 to 2020-12, judged on 2020-12 to 2026-12:**
+    - Plain pick: core dial 0.20 with rule A at 1 MNQ per $20,000. Judge years 41.1% a year, worst drop -19.9%; 2014-2026 41.8% and -28.5%.
+    - Calm fix (version 5): 44.3% / -23.3%, FAIL (deeper drop). It helped in 5 of 9 same-size settings.
+    - B5 in margin (version 6): 28.9% / -21.9%, FAIL. Both together: 46.0% / -24.1%, FAIL.
+    - The plain pick sits at the grid's corner.
+  - **T5: FAIL** in both halves.
+    - Correlation was high on 93% of core-out days, so the test could not separate anything. That was a flaw in the cloud's test design.
+    - 77% of its days were also high-VIX days.
+    - The stock phase stops: 5 stock versions, all failed.
+  - **Counts:** own-account 6, portfolio settings 36, stock 5 (closed), prop 51 (parked). Review zip NEXT14_REVIEW.zip: 45 files, checked clean.
+  - **Cloud reading:**
+    - **Do not adopt the pick yet.** "MNQ per $20,000" ties rule A's real size to the NQ price: 1 MNQ per $20,000 equals (NQ / 10,000) times the account. That is 0.42x at NQ 4,200 (2015-01), 1.24x at 12,400 (2020-12-03), about 1.84x on average over the judge years, and about 2.66x at 26,600 (2026-12).
+    - **Why the corner won:** the pick years saw a fraction of today's rule A risk.
+    - **Today's risk:** at today's prices, rule A alone repeating its worst drop (-$6,341 per MNQ) costs about -32% of the account before the core moves.
+    - **What the drop figures measure:** the 2014-2026 -28.5% mostly measures 2015-2016 with a small rule A. The judge years' -19.9% had rule A at about 70% of today's size and relied on the core rising while rule A fell.
+    - **Fix:** size rule A by risk (the noise-band width), anchored to today's band, then re-pick on a wider grid with a stress test that lines up both pieces' worst stretches.
+    - **Roll days:** a prior-day volume rule normally switches around the second Thursday of the expiry month (12-10), not 12-16. On a roll day, the band's previous close must come from the new contract, or the band is off by the roll gap (266 points this time).
+    - **Quit score:** it cannot still be 9.1 after the 12-18 winner (+169 points). The exact current value is needed for the chart check.
+    - **Real-time data:** being 10 minutes late costs nothing measurable, so the free delayed chart is usable and real-time data is optional.
+    - **Quit rule and calm fix:** keep the quit rule as written (one false alarm in 12 years is its price; no re-tuning on that one event). Accept the calm-fix FAIL without a retest.
 
 ## Queue after F23
 
