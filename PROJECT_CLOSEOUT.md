@@ -545,6 +545,22 @@ Same fills (next-day), dial, route, costs and cash rate for every row.
     - The plan's worst drop (2015-07 to 2016-06) comes from the core running near 2x in calm markets before shocks. Test a risk budget between the core dial and the rule A size, picked on 2014-2020 and judged on 2020-2026.
     - Run T5 once with past-only cut-offs as a when-out rule, and check whether it is just VIX in disguise.
     - Drop the momentum sleeve (failed the random test) and the add run-up (no free announcement dates, tiny effect). The stock phase stops if T5 fails.
+- **Cloud check (2026-12-21): Drew's first TradingView run, and the NEXT14 update:**
+  - **The screenshots are not rule A's market.** The script ran on the S&P 500 cash index (SPX, 30 minutes), not NQ, and the data was delayed: an orange D, and the bar timer showed 20:30 left at 10:19 CT, so the chart ran about 10 minutes behind.
+    - The shape looked like rule A: many quick stops, and all-day winners on Dec 10, 17 and 18. But nothing on it can be compared with the NQ engine.
+    - The second screenshot's empty middle was the price scale, not missing trades.
+    - An IV Rank panel was also on. It is not part of the rule.
+  - **Precision vs success:**
+    - Precision is the trade-by-trade match on NQ. The chart's math matched 97.4% of trades over 2014-2026 and 13 of 13 in 2026-11-18 to 2026-12-17, checked by computer; the chart itself is still unchecked.
+    - Success comes from the 12-year test (+$390 a month per MNQ at stress), not from weeks of chart. About 4 in 10 months lose, so live results alone need years to prove the edge (rough estimate 27-77 months, about 43 at 38% losing months).
+  - **Drew's stock-phase ideas vs the record:** volume-expansion breakouts (F23, 0 of 24), weekly trend (T1), rate of change (the 12-month rule, kept), volatility regimes (0 of 22), momentum stocks (T2a), 52-week highs (T2b), index additions (T3), bonds or gold when out (T4), calendar, overnight and pre-FOMC (failed), rule A on ES (NEXT7, deeper drop).
+  - **New in NEXT14:**
+    - A chart check kit for NQ, the cost of acting 2-15 minutes late, and a "what normal looks like" table.
+    - The calm-market fix (own-account version 5): in calmer-than-normal markets the core assumes only half the calm. It targets the worst drop, which began with VIX at 11.95; all 22 failed volatility rules cut size only when markets were already wild.
+    - B5 re-tested in the margin account (version 6). It was set aside only because a cash account had no spare cash when it fired.
+    - Both are judged inside a 36-setting risk-budget grid, picked on 2014-2020 and judged on 2020-2026.
+    - T5's bar is raised to 99%, since it is the 5th stock version.
+  - **Counts:** own-account 4 (versions 5 and 6 pending), stock 4 (T5 pending), prop 51.
 
 ## Queue after F23
 
