@@ -590,6 +590,37 @@ Same fills (next-day), dial, route, costs and cash rate for every row.
     - **Quit score:** it cannot still be 9.1 after the 12-18 winner (+169 points). The exact current value is needed for the chart check.
     - **Real-time data:** being 10 minutes late costs nothing measurable, so the free delayed chart is usable and real-time data is optional.
     - **Quit rule and calm fix:** keep the quit rule as written (one false alarm in 12 years is its price; no re-tuning on that one event). Accept the calm-fix FAIL without a retest.
+- **Round NEXT15 (2026-12-21): rule A at real prices and real costs:**
+  - **Big finding:** every earlier round, NEXT14 included, valued old rule A trades at today's NQ price, which also put costs at today's small share of the band.
+    - At real prices and real MNQ costs, rule A lost money in 2014-2017 and 2019.
+    - With 13-15 point bands in 2015-2017, the $4.82 cost a trade ate 0.17-0.20 band units, vs about 0.02 at today's ~200-point bands.
+    - MNQ only launched in May 2019, so those years are hypothetical for micros.
+  - **Size multiples** (1 MNQ per $20,000 = NQ / 10,000 times the account): 0.42x (2015-01), 1.25x (2020-12-03), 0.65x on average 2014-2020, 1.84x on average 2020-2026, 2.81x (2026-12-18).
+  - **Rule A's worst losing stretch:** -34.7 band units (2025-05 to 2026-01). At today's band width that would cost 71%-96% of the account at 1 MNQ per $20,000, and 36%-48% at 0.5 (depending on the band measure).
+  - **Risk-sized rule A, 25 settings, real costs:**
+    - The pre-set pick is core dial 0.10 with rule A at 0.69% of the account per band unit (0.25 MNQ per $20,000 today).
+    - Results: judge years +13.9% a year, worst drop -13.3%; 2026 +6.4%; 2014-2026 +11.2% and -27.2%.
+    - It sits at the grid's corner, and it was the only setting within the 30% limit in the pick years, because of the 2015-2017 costs.
+  - **Common-sense version (info only; every year's costs at today's share of the band):** core dial 0.20 with rule A at 0.5 MNQ per $20,000 today. Judge years +28.9% / -24.3%; 2014-2026 +36.7% / -28.4%.
+  - **Stress** (rule A's worst 12 months, 2025-05 to 2026-05, together with the core's worst 12 months): new pick -28%, common-sense version -52%, today's plan -55%, NEXT14 pick -82%.
+  - **Money for $6,000 a month (compounding month):** new pick about $675,000; common-sense version about $227,000. NEXT14's $187,000 used the average monthly gain; the compounding month gives $203,000.
+  - **Roll days:**
+    - The engine follows Databento's volume-front contract. March first out-traded December on 12-14, and the engine switched on 12-16, the usual 2-day lag (the median of 52 rolls).
+    - All 51 traded roll days used the new contract's own previous close.
+    - TradingView's NQ1! uses the old contract's close on its own switch day, so the rulebook now says to run the script on the dated contract.
+  - **Quit score:** 8.4 after the 12-18 winner (+0.69 band units). The chart table should show 8.3 (no delay, $2.82 cost). Rule A is active.
+  - **Also:**
+    - A delayed-chart reminder (checks at 9:10 to 14:40 CT).
+    - The leak scanner reads the address from a user variable.
+    - Review zip NEXT15_REVIEW.zip: 40 files, clean.
+    - Nothing switched or bought.
+  - **Cloud reading:**
+    - **Correction to the cloud's NEXT14 review:** it assumed the old dollar numbers used real prices; they used today's prices. The conclusion (do not adopt the NEXT14 pick) still holds, for a better reason: rule A's worst stretch at today's bands, and the -82% stress.
+    - **Judge sizes on today's cost share.** The 2014-2019 losses come mostly from costs when bands were tiny. That cannot return unless NQ falls about 80% in a calm market, and it is what pushed the pre-set pick into the corner.
+    - **Rule A's edge is real but rough.** Its worst stretch equals roughly 2-4 years of its average gain. Its value is in the mix, since it tends to earn when the core struggles. The worst-with-worst stress removes that help, so it is the pessimistic end.
+    - **Next: one clean menu** of 8 settings, with one cost rule and risk-sized rule A. For each: the historical drop, the drop if the helpful timing disappears (random alignment), the stress, and the money for $6,000 a month. Drew then picks the size. No new strategy research.
+    - **Planning number:** for the middle size, plan on about 20% a year (about $392,000 for $6,000 a month), not 30%+. 2014-2026 was unusually strong for the Nasdaq, and rule A's edge has been weaker since publication (+0.057 vs +0.083 band units a trade).
+    - **Data check:** on 12-10 March traded only 1.4% of December's volume, which is unusually low 6 trading days before expiry. Confirm those minutes are full downloads.
 
 ## Queue after F23
 
