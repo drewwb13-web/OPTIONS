@@ -681,6 +681,52 @@ Same fills (next-day), dial, route, costs and cash rate for every row.
       - Row 3 at the after-publication edge.
       - The core's 2000-2026 check at dials 0.10 and 0.20 with both fill methods.
       - A one-page run sheet and a roll-day reminder.
+- **Round NEXT17 (2026-12-22): lock-in, what to expect, long-history core check:**
+  - **Switch:** row 2 (core OR 12-month at dial 0.20, rule A off) is in force from 2026-12-23, chosen by the private size check. Row 3 stays written in the rulebook and starts on the first trading day of a month when its size rule gives at least 1 MNQ. New paper book EITHER20 from the 12-23 close; the 0.30 core and its job are kept as reference only. The rulebook has an in-force section, the size rule with its fallback, the skip-the-day rule and roll days through 2027. Reminders: a ROLL DAY popup at 8:00 CT on roll days (first 2027-03-17); half-hour popups are off while rule A is off.
+  - **Skip-the-day test** (row 3, 2014-12 to 2026-12, 200 draws, medians): none skipped 18.64% / -13.7%; 20% skipped 16.65% / -14.5%; 40% skipped 14.69% / -15.3%.
+  - **Expectations, 2015-01 to 2026-12** (row 2 / row 3 / core 0.10 alone):
+    - Losing years: 3 of 12 / 3 of 12 / 4 of 12.
+    - Average month: +1.28% / +1.52% / +0.72%.
+    - Losing months: 36% / 29% / 33%.
+    - Worst month: -15.5% (2015-08) / -9.7% / -7.4%.
+    - Longest below a past high: 19.8 months (2015-07 to 2017-03) / 13.6 / 18.4.
+    - 6-month windows ahead: 73% / 87% / 74%. Worst 6-month window: -22.7% / -12.8% / -12.1%.
+    - Row 2 in 2020-12 to 2026-12: +1.24% a month, 38% losing months; every year had a dip of 9-30%.
+    - Row 3 in 2018: +46% while its core lost 1.4%.
+  - **Rule A since its paper (2024-05-01):** +0.057 band units a trade, vs +0.086 before. At that edge, row 3 is 13.1% a year (2014-26) and 12.0% (2020-26), with a -19.1% worst drop. Row 2 is unchanged (14.1%, -29.6%).
+  - **Long-history core (core OR 12-month alone, real QQQ, 2000-03-08 to 2026-12-17):**
+    - Dial 0.20: 10.18% / -31.2% (2015-07 to 2016-06) with close fills; 11.00% / -29.6% (2020-02 to 03) with next-day fills.
+    - Dial 0.10: 6.49% / -17.4% (close fills); 6.85% / -18.2% (next-day fills).
+    - Row 2 sits on the 30% line. The 2000-2002 crash was not its worst, because the trend rule was out for most of it.
+    - Flag: next-day fills beat close fills at both dials.
+  - **Admin:** NEXT17_REVIEW.zip has 21 files, scanned clean. Nothing bought or traded.
+  - **Cloud reading:**
+    - **Checks pass:**
+      - Skipping 20% / 40% of days cost 1.99 / 3.95 points, in line with rule A adding about 10 points a year.
+      - Row 2's +1.28% average month vs its 1.105% compounding month implies monthly swings of about 6% (row 3: about 4%).
+      - The cloud's planning estimate for row 3 (12-13%) matches the after-paper result.
+    - **Fill flag:** plausible, since daily index moves have tended to partly reverse since 2000. It contradicts the 2006+ finding for the plain core at 0.15 (one day later cost 0.45 points a year and 6.31 points of drop), so treat the two fills as a range. Row 2's worst so far is about 30-31%.
+    - **Row 2 planning:**
+      - About 10-11% a year over 2000-2026, vs 14.1% in 2014-2026.
+      - That is about $81-110 a month per $10,000 at the compounding rate.
+      - $6,000 a month needs about $540,000-740,000.
+    - **Monthly row switch:** row 3 in months when 1 MNQ fits, else row 2. It moves the core dial between 0.10 and 0.20 with the band width, which makes it an untested volatility switch. Replace it with a one-way rule.
+    - **Drew's question (can signals manage the worst drop; regimes; dynamic markets):**
+      - More than 100 regime and warning signals were tested: 22 VIX/volatility overlays, the calm fix, 90 regime-atlas conditions, 20 gamma/panic/combination tests, macro regimes, the weather switch, rule A regimes (NEXT11), T5 and follow-through days.
+      - None cut the worst drop by more than it cut the return, in both halves and against random timing.
+      - Why: the worst drops start in calm markets (2015-07, VIX 11.95), and warning signals fire late and stay on into the rebound.
+      - The one tested thing that cuts the worst drop is a second engine that earns in other markets: row 3's worst 6-month window was -12.8%, vs -22.7% for row 2.
+    - **The blocker is the MNQ minimum.**
+      - FINRA's intraday margin rule replaced the $25,000 pattern-day-trader minimum (SEC approval 2026-04-14, effective 2026-06-04), and tastytrade adopted it on 2026-06-04.
+      - So rule A on QQQ shares (same signals, exact size, no minimum) is worth one test.
+      - Catches: taxes (MNQ has 60/40 and no wash-sale rule; QQQ day trades are short-term with wash-sale rules), and netting against the core's QQQ (the core can hold QQQM instead).
+    - **Cost guard:** pause rule A when its 60-day average cost is above 0.04 band units (a band under about 60 points for MNQ). Today the cost is about 0.012-0.02; in 2015-2017 it was 0.17-0.20. A return to "the old scale" then turns rule A off automatically.
+    - **Next (NEXT18):**
+      - Q1: rule A on QQQ shares (feasibility, plus the NEXT16 columns at real QQQ prices and costs).
+      - G1: the cost guard at real MNQ costs.
+      - A one-way row switch.
+      - The anatomy of row 2's worst drop, and a market-weather table (information only).
+      - Two new versions.
 
 ## Queue after F23
 
