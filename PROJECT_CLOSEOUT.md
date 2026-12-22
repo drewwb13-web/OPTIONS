@@ -727,6 +727,64 @@ Same fills (next-day), dial, route, costs and cash rate for every row.
       - A one-way row switch.
       - The anatomy of row 2's worst drop, and a market-weather table (information only).
       - Two new versions.
+- **Round NEXT18 (2026-12-22): rule A in QQQ shares (Q1), an "old scale" guard (G1), a one-way row switch, where the worst drop comes from:**
+  - **Q1 (rule A in whole QQQ shares, same signals, real QQQ costs): not feasible, and does not pass.**
+    - **Feasibility:**
+      - Day trading is allowed: tastytrade dropped the $25,000 minimum on 2026-06-04, and a margin account needs $2,000.
+      - No file confirms that the account is a margin account or that shorting is allowed.
+      - Buying power fails: at tastytrade's 2:1 for stocks, QQQ plus the core was too big on 36% of rule A days (worst 3.32x the account, 2019-12-26). Today's wide band needs only about 0.7x for rule A.
+    - QQQ matched NQ at 0.9999 correlation over the last month's 11 trades. QQQ's real cost per trade is about 40% of MNQ's in every year.
+    - **Results (row 2 / row 3 MNQ at today's cost share / Q1 at real costs):**
+      - 2014-12 to 2026-12: 14.09% / 18.64% / 17.39%.
+      - 2020-26: 14.40% / 15.39% / 19.62%.
+      - 2026: 9.25% / 6.36% / 25.90% (flag).
+      - Worst drop: -29.6% / -13.7% / -15.0%.
+      - Timing test worst 10%: -29.6% / -22.6% / -22.6%.
+      - Stress: -21.8% / -28.2% / -31.0% (Q1 fails by 1 point).
+      - At the after-paper edge: 14.09% / 13.07% / 12.22%.
+    - **Flag:** Q1's 2026 lead comes from its quit score peaking at 38.8, just under 40, so it kept trading while MNQ's rule A was paused (2026-01-29 to 10-19). With a higher SEC fee, its score reached 40.1 and its 2026 fell to 9.8%. The SEC fee rates by year are from memory, and 2026's $0 is unconfirmed.
+    - Shares today: 25 at $25,000, 51 at $50,000 and 83 at $80,000. Rounding moves the size by under 0.03 points.
+  - **G1 (pause rule A when its 60-day cost is above 0.04 band units):**
+    - **MNQ at real costs gives a silly result as set:** the quit rule pauses rule A in 2016-05 and it never restarts. That gives 8.33% a year with 3 trades in 12 years, at every guard line.
+    - The common-sense version leaves paused signals out of the quit score: 9.80% a year (2014-26) and 11.79% (2020-26), both below row 2.
+    - Since 2020-12, G1 would have paused MNQ on 34% of days at 0.04, and on 0% at 0.06. MNQ's real cost has been about 0.03-0.05 band units.
+    - Q1 with G1 at 0.04: 17.75% / -13.96%, never pausing after 2020-12.
+  - **Row switch (done, now one-way):**
+    - Row 3 starts the month after the account reaches the row 3 minimum at the 12-month average band (2 x band / 0.0069), then stays on.
+    - Rule A is skipped in any month when 1 MNQ is more than 1.0% of the account per band unit.
+    - **Flag:** an account between the start line and the skip line would run core 0.10 alone (8.38% a year in 2014-26, vs row 2's 14.09%).
+  - **Row 2's worst drop: -31.23% (2015-07-20 to 2016-06-27), while QQQ fell only 9.32%.**
+    - 57% came from the August 2015 crash, which the core entered at 1.62x QQQ.
+    - 43% came from the chop after it: 13 switches in or out. Days in averaged -0.09% a day; on days out, QQQ gained 0.20% a day.
+    - **2020:** -28.30% (02-19 to 03-25). The core entered at 1.80x QQQ, and 63% of the fall came before 02-28.
+  - **Weather, 2015-01 to 2026-12** (average month / losing months for core 0.20 alone, rule A alone and row 3):
+    - Wild (21 months): +1.59%/29%, +1.01%/24%, +1.83%/24%.
+    - Choppy (21): +0.71%/38%, +0.87%/38%, +1.09%/33%.
+    - Calm uptrend (39): +1.72%/36%, +1.17%/36%, +2.25%/23%.
+    - Normal (63): +1.10%/38%, +0.43%/44%, +1.10%/33%.
+    - The groups are small, so no rule follows.
+  - **Housekeeping:**
+    - Own-account versions: 8.
+    - NEXT18_REVIEW.zip: 24 files, clean. The zip script first pointed at last round's folder and included a private script; it was fixed and the zip rebuilt.
+    - Nothing ordered or bought.
+  - **Cloud reading:**
+    - **Agree with all three flags:** Q1's 2026, G1's silly MNQ result, and the start/skip mismatch. The core did not change this round.
+    - **Q1's one real finding:**
+      - QQQ's costs scale with price, so its real-cost history (17.39%) holds up far better than MNQ's (11.20%, NEXT16).
+      - It fails on buying power in calm years, not on edge.
+      - It can come back only if the account is confirmed as a margin account with shorting, and rule A is capped to the buying power left after the core.
+    - **At the after-paper edge,** every rule A row earns a little less than row 2 (12.2-13.1% vs 14.1%), with much smaller drops. Rule A is now mainly a drop-reducer.
+    - **Drop G1:** at 0.04 it pauses rule A while rule A is still profitable, and at 0.06 it never acts after 2020-12.
+    - **Quit rule at real costs:** after a long bad stretch the score can grow so far that rule A never restarts. This only matters for the hypothetical real-cost past (MNQ began in 2019), so keep the rule as written.
+    - **Start/skip fix:** in any month rule A does not trade (skip line or quit pause), run row 2 (core 0.20) instead of core 0.10 alone. One test in NEXT19 (R3C).
+    - **Faster brakes:**
+      - The anatomy points at one untested mechanism: the core enters sudden crashes at 1.6-1.8x because its 60-day swing measure reacts slowly.
+      - C1 sizes from the larger of the 10-day and 60-day swings.
+      - It is one test set in advance, judged on QQQ 2000+ and the S&P 500 1976+, both halves, both fills.
+      - The earlier 22 volatility rules were thresholds, and the calm fix was a floor; neither was this.
+    - **Drew asked why paper:**
+      - The backtest is the proof, and paper is only Drew's own real-money switch.
+      - What is left before real money is execution: the account type, the trade list, and a core chart check. NEXT19 builds a core chart kit.
 
 ## Queue after F23
 
