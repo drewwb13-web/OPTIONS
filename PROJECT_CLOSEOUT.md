@@ -850,6 +850,36 @@ Same fills (next-day), dial, route, costs and cash rate for every row.
     - At 0.30, 2000-03-08 to 2026-12-17: the combined rule made 13.87% a year with a -41.91% worst drop, vs 10.82% and -41.45% for the 200-day rule alone.
     - Rule A waits only for the account to reach the row 3 minimum. The only steps left are Drew's chart check and, if a margin account with shorting is confirmed, a capped Q1.
     - A small screen add-on was requested: only the followed line, its own settings in the header, one plain line per rule with its trigger price, and a rule A status line.
+- **Screen add-on done (2026-12-22), plus cloud gap review:**
+  - **New CORE screen:** shows only the followed line (CORE OR 12-MONTH, dial 0.20, paper book EITHER20) from 12-23, with the old lines under "for reference only".
+  - **Preview at 2:14 PM CT:**
+    - QQQ $666.54. 200-day rule OUT: -2.8% from its line of $685.87; back in above $692.73.
+    - 12-month rule IN at +8.7%; it flips below about $613.09, a line that moves daily.
+    - Target 0.58x. Rule A health score 8.4.
+  - **Gaps found by the cloud review:**
+    1. **No order math for the real account.** The screen sizes only the $5,000 paper book, so the owner has no share counts for their own account.
+    2. **Wrong line recorded.** The automatic 2:40 PM job still records only the old 0.30 band-only line.
+    3. **Paper book starts off the backtest.** EITHER20 buys the 0.58x target, but the backtest holds 0.74x (no 0.25x move since its last resize). Copying 0.74x keeps the book and the backtest identical trade for trade.
+    4. **Rounding.** At about $667 a share, 1 QQQ share is 13.3% of a $5,000 paper book, so whole-share rounding can be up to 6.7 points off the target. The paper book is only a check, so it should hold the exact %.
+    5. **Drift not checked.** Nobody has checked whether the backtest holds a fixed % between trades or lets the shares ride. A real account lets them ride.
+    6. **TradingView not set up:**
+       - The core chart script has not been added.
+       - The rule A chart was last seen on SPX with delayed data (NEXT13), and the NQ chart check was never confirmed. It is needed only when rule A starts.
+    7. **Missed runs.** Nothing yet catches up a 2:40 or 3:20 PM run missed while the PC was off or asleep.
+  - **Share math (example per $10,000 at the preview prices, 58%):**
+    - QQQ: 9 shares, $5,998.86 (60.0%), using nearest whole-share rounding. Rounding down gives 8 shares (53.3%).
+    - SGOV: 39 shares, $3,912.09.
+    - Cash left: $89.05.
+    - At the 0.20 dial, QLD starts when the 60-day swing is below 20% and reaches 100% QLD at 10%.
+    - Row 2 never borrows, so it works in a cash or a margin account.
+  - **Next prompt (NEXT20), one paste:**
+    - a YOUR ORDER block on the CORE screen. The account value is typed at the prompt and never saved; a 12345 search test proves it.
+    - the 2:40 job records the followed line;
+    - EITHER20 copies the backtest holding and holds the exact %;
+    - the drift check;
+    - missed-run catch-up and early-close times;
+    - a TradingView backup: the core chart shows the screen's HOLD NOW with the 0.25x rule replayed, with ADJ on and off expectations and a copy-script icon;
+    - the ORGANIZE round (skipped if already done) and the run-mode documents.
 
 ## Queue after F23
 
