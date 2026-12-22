@@ -785,12 +785,67 @@ Same fills (next-day), dial, route, costs and cash rate for every row.
     - **Drew asked why paper:**
       - The backtest is the proof, and paper is only Drew's own real-money switch.
       - What is left before real money is execution: the account type, the trade list, and a core chart check. NEXT19 builds a core chart kit.
+- **Round NEXT19 (2026-12-22): where we stand, core chart kit, C1, R3C:**
+  - **Admin:**
+    - Part 0 did not run (no REAL MONEY: YES), so everything stays paper. Nothing was ordered or bought.
+    - Own-account versions: 10. NEXT19_REVIEW.zip: 23 files, clean.
+  - **Where we stand (2026-12-21 close):**
+    - Row 2 is IN through the 12-month rule (QQQ +12.0% over 12 months).
+    - The 200-day band has been OUT since 11-16: QQQ $677.99 vs its 200-day line $685.56. It goes back in above $692.42.
+    - The 60-day swing is 34.1%. The engine holds 0.74x (74% QQQ / 26% SGOV); today's target is 0.59x. The size changes only on a 0.25x move.
+    - Flag: the new paper book EITHER20 buys to 0.59x on 12-23, below the engine's 0.74x.
+  - **Paper books since they opened:**
+    - EITHER30 and ROC12_30: +1.67%.
+    - QQQ buy and hold: +1.19%.
+    - CORE30, CORE25 and CORE15: +0.27%.
+    - Old G4 MNQ book: -22.61%.
+    - Real money: none.
+  - **Row 2's trading:** 3.0 switches and 4.9 resizes a year (2015-2026), about 7.9 trades a year.
+  - **Data spend:** about $102.75 of Databento's $125 free credit, so $0 out of pocket is expected. To be confirmed on the billing page.
+  - **Core chart kit:**
+    - core_check_tradingview.pine draws only.
+    - A Python copy of its logic matched the engine's IN/OUT on all 6,738 days (2000-03 to 2026-12).
+    - It needs dividend-adjusted prices: raw prices disagree on 47 days (5 since 2020).
+    - It has not yet been run on TradingView.
+  - **C1 (size from the larger of the 10-day and 60-day swings): FAIL, 7 of 8.**
+    - The worst drop was smaller everywhere, and every named shock was 3-9 points smaller (QQQ 2020 with next-day fills: -22.6% vs -29.6%).
+    - The miss: QQQ with next-day fills, 2013-07 to 2026-12. Return fell from 16.96% to 14.52% a year, and return per unit of drop from 0.57 to 0.55.
+    - Trades: 12.5 a year vs 7.1.
+  - **R3C (in a row 3 month without rule A, the core runs at 0.20): PASS.**
+    - 2014-12 to 2026-12: 19.02% a year (row 2 14.09%, row 3 18.64%).
+    - Worst drop -17.95%; timing test worst 10% -26.6%; stress -28.2%.
+    - At the after-paper edge: 15.37% (row 2 14.09%, row 3 13.07%).
+    - Flags: dial 0.20 was used in only 9 months (2026-02 to 10), and the skip-line case never triggered in 2014-2026.
+    - Now in the rulebook and in core_choice.py.
+  - **Cloud reading:**
+    - **C1:** agree with the FAIL.
+      - Its effect matches holding less: about 3.4 points less drop for about 2.4 points less return a year in 2013-2026.
+      - It also doubles trades.
+      - With 100+ signals and C1 all failing, the dial is the only reliable drop lever. No retest.
+    - **R3C:** agree with the PASS. It keeps the risk budget constant when rule A stops, so it is the row 3 version to use once the account reaches the minimum.
+    - **Paper books:**
+      - EITHER20 should copy the engine's current holding (0.74x), so the book and the backtest stay identical.
+      - Retire the G4 MNQ book (a failed forward test from the prop phase).
+      - Freeze the redundant reference books, and keep EITHER20 and QQQ buy and hold.
+    - **Research status:**
+      - The plan is final: row 2 now, and R3C once the account reaches the row 3 minimum.
+      - The open queue is the core rule on Bitcoin (free; a possible second engine with no size minimum, but a short history) and B5 on more ETFs (low value).
+      - A capped Q1 returns only if a margin account with shorting is confirmed.
+    - **Next:** an ORGANIZE round, then run mode with check-ups every 3 months. The ORGANIZE round covers:
+      - a file map;
+      - archive moves only (no deletions);
+      - retiring the old books and jobs;
+      - START_HERE, RUN_MODE, a check-up prompt and a rule A start checklist.
 
 ## Queue after F23
 
 - F26 stock momentum (M1-M4), pre-registered in `RULES_F26.md`. It needs survivorship-free stock data, so it runs only after a data purchase.
 - Before buying: a free pre-screen of published stock anomalies, using Ken French and Open Source Asset Pricing returns, which are survivorship-free.
 - B5 extended to more ETFs, and the core rule applied to Bitcoin. Both are free.
+- **Status 2026-12-22:**
+  - F26 and the stock-anomaly pre-screen are closed with the stock phase (NEXT14).
+  - Still open and free: the core rule on Bitcoin (the most useful, since it needs no size minimum), and B5 on more ETFs (low value).
+  - Conditional: a capped Q1 (rule A in QQQ shares within the buying power left after the core), only if a margin account with shorting is confirmed.
 
 ## Earlier queue (done)
 
