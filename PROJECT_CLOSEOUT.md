@@ -621,6 +621,66 @@ Same fills (next-day), dial, route, costs and cash rate for every row.
     - **Next: one clean menu** of 8 settings, with one cost rule and risk-sized rule A. For each: the historical drop, the drop if the helpful timing disappears (random alignment), the stress, and the money for $6,000 a month. Drew then picks the size. No new strategy research.
     - **Planning number:** for the middle size, plan on about 20% a year (about $392,000 for $6,000 a month), not 30%+. 2014-2026 was unusually strong for the Nasdaq, and rule A's edge has been weaker since publication (+0.057 vs +0.083 band units a trade).
     - **Data check:** on 12-10 March traded only 1.4% of December's volume, which is unusually low 6 trading days before expiry. Confirm those minutes are full downloads.
+- **Round NEXT16 (2026-12-22): one clean size menu:**
+  - **Setup:** every row charges rule A's costs at today's share of the band in every year, runs the quit rule, starts at $100,000 and uses stress fills. "2014-26" is 2014-12-10 to 2026-12-17; "2020-26" is 2020-12-04 to 2026-12-17.
+  - **Menu** (worst drop = in history; timing = median / worst 10% of 1,000 random shifts of rule A against the core; stress = rule A's worst 12 months on top of the core's worst 12; $6K = money needed for $6,000 a month):
+
+| Row | Setting | 2014-26 | 2020-26 | 2026 | Worst drop | Timing | Stress | 12-month windows ahead | $6K | Within 30% on all three |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | Core 0.30 only | 17.41% | 17.21% | 2.29% | -36.3% (2020-02..03) | -36.3 / -36.3 | -25.8% | 74% | $445,714 | no |
+| 2 | Core 0.20 only | 14.09% | 14.40% | 9.25% | -29.6% (2020-02..03) | -29.6 / -29.6 | -21.8% | 75% | $543,295 | **yes** |
+| 3 | Core 0.10 + rule A 0.69% | 18.64% | 15.39% | 6.36% | -13.7% (2025-10..2026-03) | -19.4 / -22.6 | -28.2% | 95% | $418,153 | **yes** |
+| 4 | Core 0.20 + rule A 0.35% | 19.68% | 17.79% | 10.23% | -25.6% (2015-07..2016-07) | -29.6 / -30.5 | -29.4% | 83% | $397,724 | no (by 0.5) |
+| 5 | Core 0.20 + rule A 0.69% | 25.36% | 21.51% | 9.94% | -25.7% (2015-07..2016-07) | -29.9 / -32.7 | -37.0% | 90% | $315,539 | no |
+| 6 | Core 0.20 + rule A 1.38% | 36.74% | 28.93% | 10.31% | -28.4% (2015-12..2016-06) | -34.0 / -41.0 | -52.2% | 92% | $227,106 | no |
+| 7 | Core 0.30 + rule A 0.69% | 29.29% | 24.89% | 3.49% | -31.0% (2015-07..2016-07) | -36.6 / -38.8 | -40.2% | 86% | $277,283 | no |
+| 8 | Today's plan (0.30 + 0.5 MNQ per $20,000) | 22.24% | 22.68% | 4.46% | -34.2% (2020-02..03) | -36.3 / -37.3 | -54.6% | 81% | $355,493 | no (fails all three) |
+
+  - **Rule A details:**
+    - Rule A's worst stretch (-34.7 band units) costs 12.0% of the account in row 4, 23.9% in rows 3, 5 and 7, and 47.9% in rows 6 and 8.
+    - The smallest account where 1 MNQ is not oversized: $80,000 for rows 3, 5 and 7, $160,000 for row 4, and $40,000 for rows 6 and 8.
+  - **History drops were lucky:** in the rule A rows, the history drop was smaller than in 94-100% of the 1,000 timing shifts. Row 3's beat all 1,000.
+  - **Info only, at real 2015-2017 costs:** row 3 is 11.20% / -27.2%, and row 6 is 20.28% / -53.3%.
+  - **Consistency checks:** row 6 equals NEXT15's common-sense version, and row 1 equals the core at 0.30.
+  - **Small checks:**
+    - No partial downloads. The minute file holds only the front contract by design. Databento's daily bars equal the stored minutes on all 329 days checked. Since 2023-09 the back month trades 1.3-4.8% of the front at that point (5-8% in 2020-2023).
+    - **Pine file:** load `rule_a_tradingview_30m.pine` (14,967 bytes, saved 2026-12-21, with the "Rule A status" row). `rule_a_tradingview.pine` is retired.
+    - **March 2027 roll:**
+      - NQH2027 expires 2027-03-19.
+      - June is expected to out-trade March on 2027-03-15, as it did on the Monday of expiry week in 7 of the last 8 rolls.
+      - Before the open on 2027-03-17, switch the chart to NQM2027 and restart the chart's quit-score count that day.
+    - The private sizing file was updated (not quoted). NEXT16_REVIEW.zip has 16 files and is clean.
+    - Nothing was switched or bought.
+  - **Cloud reading:**
+    - **Math checked:**
+      - The $6K column matches the compounding month in all 8 rows (within $100).
+      - The worst-stretch column = 34.7 x R.
+      - The smallest account = $2 x 277 points / R.
+      - Rule A adds about 16 points a year per 1% of risk in rows 4, 5 and 6 alike, so the menu is internally consistent.
+    - **Recommendation: row 3,** with two conditions; otherwise row 2.
+      - The account is at least about $80,000. Below that, 1 MNQ is oversized.
+      - Drew can watch every half-hour check on the days he trades rule A. Skip whole days otherwise, and never leave a trade unwatched.
+    - **Row 3 vs row 2:**
+      - Higher return: 18.64% vs 14.09% in 2014-26, and 15.39% vs 14.40% in 2020-26.
+      - Smaller bad-case drop: -22.6% vs -29.6% at the timing test's worst 10%.
+      - Steadier: 95% vs 75% of 12-month windows ended ahead.
+      - Row 2 is simpler and has no futures.
+    - **Today's plan must go:** row 8 fails all three tests.
+    - **Row 2 is not proven over a long history:**
+      - Its -29.6% sits right at the limit, and it covers only 2014-2026 with near-close fills.
+      - The record's 2000-03-08 to 2026-12-17 test of core OR 12-month at 0.30 (next-day fills) had a -41.91% worst drop.
+      - So the core needs a 2000-2026 check at dials 0.10 and 0.20 before row 2 is relied on.
+    - **Planning numbers for row 3 (cloud estimate, not data):**
+      - About 12-13% a year. That assumes rule A at its after-publication edge (about +0.057 band units a trade, about 6.4% a year at 0.69%) plus the core part at its long-run level.
+      - That is about $950-1,020 a month per $100,000 on average, so $6,000 a month needs about $590,000-630,000. History says 15.4-18.6%.
+      - A $100,000 account trades 1 MNQ, an effective 0.55% at today's band, so it runs a little under full size.
+    - **2026:** row 3 made only +6.36% in 2026 alone. Rule A's worst stretch and the quit-rule pause (2026-01-29 to 10-16) both fell in it.
+    - **Next (NEXT17):**
+      - Lock in row 3 (or row 2) in the rulebook and paper books, and add the skip-the-day rule.
+      - Year-by-year, month and 6-month expectations.
+      - Row 3 at the after-publication edge.
+      - The core's 2000-2026 check at dials 0.10 and 0.20 with both fill methods.
+      - A one-page run sheet and a roll-day reminder.
 
 ## Queue after F23
 
