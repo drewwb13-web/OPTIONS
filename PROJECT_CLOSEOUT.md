@@ -2,7 +2,7 @@
 
 This file records where the research finished, written so a fresh session can pick it up
 without re-deriving anything. The working files live on Drew's machine in
-`C:\Users\drew_\OneDrive\Desktop\downloads\WORK_2026_10\`: `FINAL_PLAN.md`,
+a local work folder (WORK_2026_10): `FINAL_PLAN.md`,
 `DISCOVERY_REPORT.md`, `RESEARCH_LEDGER.csv` and the round reports.
 
 Constraints throughout: $5,000 total capital, trades NQ/MNQ, uses Lucid Trading for prop
