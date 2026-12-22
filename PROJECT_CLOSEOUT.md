@@ -880,6 +880,57 @@ Same fills (next-day), dial, route, costs and cash rate for every row.
     - missed-run catch-up and early-close times;
     - a TradingView backup: the core chart shows the screen's HOLD NOW with the 0.25x rule replayed, with ADJ on and off expectations and a copy-script icon;
     - the ORGANIZE round (skipped if already done) and the run-mode documents.
+- **Round NEXT20 (2026-12-22): order math, fixes, chart backup, organize, run mode:**
+  - **Admin:**
+    - Nothing was deleted, ordered or bought.
+    - 87 moves (49 Desktop items), each listed in the archive's MOVED.txt.
+    - Review zip (29 files) is in reports\; the leak scan is clean.
+    - The monthly private check says row 2.
+  - **YOUR ORDER (on the screen from 12-23):**
+    - It takes the typed account value and shares.
+    - It gives whole QQQ/QLD shares (nearest, no margin), SGOV for the rest, and SELL lines first.
+    - Tested at $10K, $50K and $100K for 58%, 130% and OUT.
+    - The typed value is never saved: a search for 12345 found 0 hits.
+  - **2:40 PM job:** now records the followed line in core_line_log.csv. The old 0.30 line runs only as reference.
+  - **EITHER20:** copies the backtest, buying 0.74x at the 12-23 close instead of the 0.59x target.
+  - **Chart script vs engine:**
+    - With adjusted closes: 0 differences on every line over 6,739 days (2000-03-08 to 2026-12-22).
+    - Unadjusted: 47 days differ on IN/OUT and 1,510 on size.
+  - **Fixed % vs shares riding** (2014-12 to 2026-12, close fill):
+    - 11.99% vs 12.04% a year; worst drop -31.23% vs -31.18%.
+    - Same trade days, so the book lets shares ride.
+  - **Missed runs:** 2026-11-30 (PC asleep) and the 11-27 opening decision. Jobs now catch up, and the books fill missed days in order.
+  - **Jobs:**
+    - Running: 2:40 decision, 11:40 early-close decision, 3:20 books, nightly local backup, Sunday core backup, daily NQ minute save.
+    - Disabled, not deleted: three old forward-test jobs and two YouTube channel jobs.
+  - **Frozen books:** most ended between 0% and +0.43%; G4 MNQ ended at -26.97%.
+  - **Open from the report:**
+    - The Pine script was not compiled.
+    - A private sizing file sits on a cloud-synced Desktop.
+    - The row check's band data ends 2026-12-17.
+    - The first scheduled 3:20 PM run on the full path is 12-23.
+    - The rule A real-time data price was not re-checked.
+    - Popup wording is outdated.
+  - **Cloud reading:**
+    - **Correction (fill basis):**
+      - Row 2's headline (14.09% a year 2014-12 to 2026-12, worst -29.57%) uses next-day fills, the engine default.
+      - Same-day trading at 2:40 PM matches the close-fill case: 11.99% (2014-12 to 2026-12) and 10.18% (2000-03 to 2026-12), worst drop -31.2% (2015-07 to 2016-06).
+      - The next-day edge came after 2014. The implied 2000-03 to 2014-12 gap is about -0.16 points a year, close to even, so it is no reason to delay trades.
+      - Planning numbers: about $81-95 a month per $10,000. $6K a month needs about $633K-740K with row 2 alone.
+      - Row 3 and R3C are to be re-run with close fills on the core part.
+    - **TradingView free plan:**
+      - Third-party sources (Oct-Nov 2026) give Basic 2 indicators per chart, 1 saved layout and 5,000 bars. Volume uses a slot.
+      - One script at a time is enough: the core script on QQQ 1-day now, the NQ script only once rule A starts.
+      - Dividend adjustment on Basic is unconfirmed. The script should request adjusted data itself, show which it got, and fall back to the CORE button for size.
+    - **NQ data process:**
+      - A free overlap test of Yahoo vs Databento. Pass: band within 1% on average, no day more than 3% off, and at least 95% of trades the same.
+      - If it passes, the row check and the health score extend with the daily Yahoo save after 12-17.
+      - A gap guard for missed days.
+      - A free Databento quote for a top-up before the row 3 switch; buy only on BUY DATA: YES.
+    - **Flags:**
+      - Confirm the two disabled YouTube jobs came from the trading research; otherwise re-enable them.
+      - Move the private sizing file off the synced Desktop.
+    - **Next:** NEXT21 (NQ data process, one-script TradingView, close-fill numbers, small fixes).
 
 ## Queue after F23
 
