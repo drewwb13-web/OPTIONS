@@ -836,6 +836,20 @@ Same fills (next-day), dial, route, costs and cash rate for every row.
       - archive moves only (no deletions);
       - retiring the old books and jobs;
       - START_HERE, RUN_MODE, a check-up prompt and a rule A start checklist.
+- **CORE screen check (2026-12-22, 1:25 PM CT, preliminary, paper):**
+  - **Followed line (through 12-22):** CORE OR 12-MONTH 0.30 (EITHER30). It is IN, holding 94% QQQ / 6% SGOV against a target of 0.88x, so HOLD (a 0.07x move, under 0.25x).
+  - **Reference line:** the band-only CORE 0.30 is OUT (100% SGOV).
+  - **Prices:**
+    - QQQ $667.42 live; 200-day line $685.88 (-2.7%); back in above $692.73.
+    - 12-month change +8.9%. It would turn negative below about $612.87; that line moves daily.
+    - 60-day movement 34.2%.
+  - **Paper books** ($5,000 each): EITHER30 +1.67%, CORE30 +0.27%.
+  - **From 12-23:** the followed line becomes CORE OR 12-MONTH 0.20 (EITHER20), with a target of about 0.58x at today's movement.
+  - **Cloud explanation to Drew:**
+    - The screen shows the two building blocks (the 200-day rule and the 12-month rule) and the combined rule. Only the combined rule is followed.
+    - At 0.30, 2000-03-08 to 2026-12-17: the combined rule made 13.87% a year with a -41.91% worst drop, vs 10.82% and -41.45% for the 200-day rule alone.
+    - Rule A waits only for the account to reach the row 3 minimum. The only steps left are Drew's chart check and, if a margin account with shorting is confirmed, a capped Q1.
+    - A small screen add-on was requested: only the followed line, its own settings in the header, one plain line per rule with its trigger price, and a rule A status line.
 
 ## Queue after F23
 
