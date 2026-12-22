@@ -931,6 +931,63 @@ Same fills (next-day), dial, route, costs and cash rate for every row.
       - Confirm the two disabled YouTube jobs came from the trading research; otherwise re-enable them.
       - Move the private sizing file off the synced Desktop.
     - **Next:** NEXT21 (NQ data process, one-script TradingView, close-fill numbers, small fixes).
+- **Round NEXT21 (2026-12-22): NQ data process, one-script chart, same-day numbers:**
+  - **Admin:** nothing was bought, sent or deleted. The review zip (28 files) is in reports\. Leak scan clean.
+  - **NQ data on hand:**
+    - Databento 1-minute: 2014-01-02 to 2026-12-18. Clean days run to 12-17, with 6 missing, all in 2014.
+    - Yahoo NQ=F minutes: 2026-11-08 to 12-22, none missing.
+    - Health-score shadow trades: 13, from 12-01 to 12-22.
+  - **Overlap test: FAIL on 12 comparable days:**
+    - The band passed: average gap 0.35%, worst day 1.87%.
+    - Trades: 9 of 11 the same (82%, against the 95% needed). All three mismatches fell on the December contract switch (12-14 to 12-16).
+    - The row check and health score stay on Databento: health 9.1 as of 12-17. The Yahoo score (8.7) is shown as information only.
+  - **Gap guard is on:** missed days refill from up to about 30 days back.
+  - **Databento quote:** 12-18 to today about $0.02; one month about $0.17. Recommended: a single top-up just before the row 3 switch.
+  - **Same-day (close fill) numbers:**
+    - 2014-12 to 2026-12: row 2 11.99% / -31.23% (37% losing months); row 3 17.73% / -15.25%; R3C 18.04% / -18.38%.
+    - Row 2, 2000-03 to 2026-12: 10.18% / -31.23%.
+    - Next-day ends of the range: 14.09%, 18.64%, 19.02%. With next-day fills the script matches earlier rounds to the cent.
+  - **Privacy:**
+    - The private sizing file moved off the synced Desktop.
+    - The cloud-uploading backup now refuses the private folder; the local nightly backup keeps private files.
+  - **Charts:**
+    - The core chart table shows ADJ ON/OFF and points to the CORE button for size when ADJ is off.
+    - One Pine v6 fix in the rule A script.
+    - The docs now say to run one script at a time.
+    - For 12-23: hold 0.74x for any close between about 619 and 695.
+  - **Other:**
+    - The two YouTube channel jobs were made for research (R11), so they stay off.
+    - Popup wording fixed.
+    - The 12-23 runs are item 7 of the check-up.
+    - YOUR ORDER test (made-up $50,000): BUY 55 QQQ, BUY 131 SGOV; the typed value appears in no log.
+    - Live NQ chart data: TradingView lists $7.00 a month for CME real-time (other sites say $9.95), plus a paid TradingView plan.
+  - **Cloud reading:**
+    - **Error:** the "$ a month per $10,000" column used the average month. The compound rate gives:
+      - row 2: $95 (2014-26) and $81 (2000-26);
+      - row 3: $137;
+      - R3C: $139.
+      - The "$6,000 a month" column is right.
+    - **Buy-and-hold yardstick:**
+      - A cloud estimate from QQQ's published yearly total returns, to be confirmed on the same data: about 17.7% a year for 2014-12 to 2026-12, worst about -35% (2021-11 to 2022-12).
+      - Row 2 trails it by about 6 points a year in 2014-26, with a similar worst drop.
+      - Over 2000-03 to 2026-12, row 2 beats it: 10.18% vs 7.61%, and -31% vs -83%.
+      - R3C matches its 2014-26 return with about half the drop.
+    - **Why rule A is parked, in dollars:**
+      - Its worst stretch was about 34.6 band units (-23.9% at 0.69%). With 1 MNQ that is about $12,000 at the 12-month average band and about $19,100 at today's band.
+      - Minimum accounts (average band / today's band): 0.69%: $50,300 / $80,000. 1.0%: $34,700 / $55,200. 1.38%: $25,150 / $40,000.
+      - 1 MNQ on $25,000 means a worst stretch of about -48%; on $12,500, about -96%.
+    - **Acceleration levers:**
+      - money added;
+      - real money (a decision only the owner makes);
+      - the dial: 0.30 gave 17.41% / -36.3% with next-day fills (NEXT16 menu);
+      - rule A at the right size;
+      - row 6 (core 0.20 + 1.38%): 36.74%, timing test worst 10% -41.0%, stress -52.2%, next-day fills;
+      - capped Q1 (rule A in QQQ shares, any size; needs a margin account with shorting): not yet tested.
+    - **Next:** NEXT22, which will:
+      - put everything on one same-footing menu with QQQ buy-and-hold as the yardstick;
+      - add capped Q1 and earlier MNQ starts;
+      - show privately which rows the account qualifies for;
+      - fix the $ a month column.
 
 ## Queue after F23
 
