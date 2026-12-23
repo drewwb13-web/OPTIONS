@@ -1035,6 +1035,34 @@ Same fills (next-day), dial, route, costs and cash rate for every row.
     - Owner feedback: unclear how the two strategies fit; thought rule A was only for prop firms; places orders manually, so the YOUR ORDER questions are unwanted.
     - Owner's choice is pending: stay at 0.20, dial 0.30, or buy and hold.
   - **Next:** NEXT23 – simplify the button (drop YOUR ORDER) and apply the owner's line choice.
+- **Owner direction (2026-12-23), after NEXT22:**
+  - The main account runs the core only, at dial 0.30, from the next trading day.
+  - Rule A is out of the main account: no MNQ, no QQQ-share day trades, no combined rows. Day trading is allowed only in a separate bucket where the most that can be lost is prop fees or a small fixed options budget.
+  - **Owner's question: why does rule A fail at prop firms?** From NEXT6-NEXT10:
+    - A Topstep 50K account is closed at a $2,000 loss (its Maximum Loss Limit; the profit target is $3,000). Even at 1 MNQ, a normal losing trade costs $200-$600, and the worst stretch was -$5,864 (2025-04-25 to 2026-01-30, stress). Sizing the worst drop to fit the limit gave 0 contracts.
+    - All accounts take the same trades, so they pass and fail together.
+    - With Topstep's official rules, 2020-12 to 2026-12 at 3 MNQ:
+      - +$280 to +$587 a month;
+      - nothing paid in 2024 or 2025;
+      - the fee hole reached -$18,016 (2023-07 to 2026-03).
+    - The same trades in an own account under stress made about +$1,155 a month, for a worst drop of about -$17,500.
+  - **Corrections:**
+    - The cloud told the owner that prop fees cost more than they pay out. That was too simple: rule A at Topstep was slightly positive on average, but unreliable (ahead after 6 months in only 25% of 1,000 replays).
+    - The NEXT21 entry converted rule A's -34.6 band-unit worst stretch (2025-05 to 2026-01) to about $12,000-$19,100 at 1 MNQ. That conversion uses the whole day's average band, which was flagged as extreme at the time. The dollar test of the same stretch was -$5,864 per MNQ (NEXT10). The NEXT22 private dollar figure was converted the same way, so it is also too high.
+  - **Never tested for prop:**
+    - the micro S&P (MES); rule A makes money on ES after costs (NEXT7);
+    - one account at a time under a fixed monthly fee budget;
+    - a static (non-trailing) drawdown account.
+    - Rule A traded with same-day QQQ options, where the loss is capped at the premium, has also never been tested. Real option data needs a cost quote first.
+  - **Next, NEXT23:**
+    - Apply dial 0.30 and the simpler button.
+    - One last prop test:
+      - 1 MNQ or 1 MES on Topstep 50K or 150K, plus a static 50K if Topstep's own pages offer one;
+      - one account at a time, with a $200 a month fee budget;
+      - picked on 2014-2020, judged on 2020-12 to 2026-12.
+      - To pass it needs all four: at least +$300 a month after all fees under stress; ahead after 12 months in 70% of 1,000 replays; better than random directions in 99% of runs (stricter, since about 57 prop versions will have been tried); and a fee hole no deeper than 12 months of budget.
+      - A fail closes prop for good.
+    - Options get a plain summary and a free data quote only.
 
 ## Queue after F23
 
