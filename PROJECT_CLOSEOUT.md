@@ -988,6 +988,53 @@ Same fills (next-day), dial, route, costs and cash rate for every row.
       - add capped Q1 and earlier MNQ starts;
       - show privately which rows the account qualifies for;
       - fix the $ a month column.
+- **Round NEXT22 (2026-12-23): one menu against buy and hold:**
+  - **Admin:** backtests only; nothing switched or bought. The review zip (13 files) is clean. Private results are kept off the record.
+  - **Yardstick, QQQ buy and hold (same data and dividends):**
+    - 2014-12 to 2026-12: 17.51% a year; worst -35.1% (2021-12 to 2022-11); 23.5 months below a past high; 37% losing months. The cloud estimate of 17.7% was close.
+    - 2000-03 to 2026-12: 7.65% a year; worst -83.0% (2000-03 to 2002-10); 178.8 months below a past high.
+  - **Menu (2014-12 to 2026-12, close fills, real historical costs, quit rule on).** Return a year is full edge / after-paper edge where both are given. Timing is the timing test's worst 10%.
+
+    | Row | Return a year | Timing | Stress | $ a month per $10K |
+    |---|---|---|---|---|
+    | QQQ buy and hold | 17.51% | -35.1% | -34.8% | $135 |
+    | Row 2 (core 0.20) | 11.99% | -31.2% | -27.2% | $95 |
+    | Core 0.25 | 13.44% | -36.2% | -32.3% | $106 |
+    | Core 0.30 | 14.44% | -39.4% | -35.2% | $113 |
+    | R3C on MNQ | 11.51% / 11.39% | -32.3% | -56.4% | $91 |
+    | Core 0.20 + MNQ 0.69% | 10.49% | -37.5% | -58.6% | $84 |
+    | Core 0.20 + MNQ 1.38% | 8.83% | -45.5% | -90.0% | $71 |
+    | Capped Q1, core 0.20 + QQQ 0.69% | 18.89% / 15.28% | -35.4% | -43.6% | $145 |
+    | Capped Q1, core 0.20 + QQQ 1.38% | 19.48% / 15.67% | -35.6% | -60.0% | $149 |
+
+    - The earlier-MNQ-start rows equal R3C on this history: in 2014-17, one MNQ was always under both lines.
+  - **Why MNQ fell:**
+    - In 2014-17, real costs were about 0.2 band units a trade, so the quit rule kept rule A paused in 127 of 145 months. At today's cost share, R3C was 18.04%.
+    - The -56% to -90% stress results come from that expensive stretch.
+  - **Capped Q1:**
+    - Smallest account is $2,000 (the margin minimum).
+    - The 2:1 margin cap binds on 74-100% of trade days, cutting size by 29-63%. Uncapped, the 1.38% row made 30.89%.
+    - Signals still come from NQ, and fills are NQ prices scaled to QQQ. QQQ borrow is unchecked.
+  - **Pre-written pick:**
+    - Within 30%: none (closest -30.8%).
+    - Within 40% and 50%: buy and hold, which has no exit (-83% in 2000-02).
+    - Best non-yardstick row: capped Q1 (15.28-15.67% after-paper).
+  - **Cloud reading:**
+    - On 2014-26, no row beats buy and hold at the after-paper edge.
+    - Core 0.30 is beaten by buy and hold on both return and timing-test drop in 2014-26. The core's case rests on 2000-26: 10.18% vs 7.65%, -31% vs -83% at 0.20; and 13.87% / -41.91% at 0.30 with next-day fills.
+    - Rule A at small accounts: the after-paper QQQ-share version adds about $24 a month per $10,000 over row 2, or $6 over dial 0.30, for half-hourly checks. It is not worth the effort until the account is much larger, so it stays parked.
+    - Years until $6,000 a month, starting from $10,000, if the 2014-26 returns repeat:
+
+      | Line | Adding $500/mo | $1,000/mo | $2,000/mo |
+      |---|---|---|---|
+      | Core 0.20 | 21.2 years | 16.4 | 11.8 |
+      | Core 0.30 | 17.6 | 13.7 | 9.9 |
+      | Buy and hold | 14.4 | 11.3 | 8.2 |
+
+    - Contributions, not strategy tweaks, set the pace at this size.
+    - Owner feedback: unclear how the two strategies fit; thought rule A was only for prop firms; places orders manually, so the YOUR ORDER questions are unwanted.
+    - Owner's choice is pending: stay at 0.20, dial 0.30, or buy and hold.
+  - **Next:** NEXT23 – simplify the button (drop YOUR ORDER) and apply the owner's line choice.
 
 ## Queue after F23
 
