@@ -1102,6 +1102,51 @@ Same fills (next-day), dial, route, costs and cash rate for every row.
       - beat random entries 99% of the time;
       - be up in 8 of 12 years, and stay ahead without its best year.
     - If all three fail, the rulebook gets "STOCK PHASE CLOSED".
+- **Round NEXT23 (2026-12-23): core 0.30 live line, PROP CLOSED, options quote:**
+  - **Core:**
+    - Dial 0.30 runs from the 12-23 2:40 PM decision. No 0.20 trade was ever placed.
+    - Paper books: EITHER20 is frozen with no position. EITHER30 starts fresh at $5,000.
+    - The screen now shows only the answer, the holdings and the reason. YOUR ORDER and the rule A line are gone.
+  - **Dial 0.30, deciding at 2:40 PM and trading before the close:**
+    - 2014-12..2026-12: 14.4% a year, worst drop -39.4% (2015-07-20..2016-06-27), $113 a month per $10,000.
+    - 2000-03..2026-12: 12.6% a year, worst drop -42.4% (2007-10-31..2009-05-22), $100 a month.
+  - **First screen (7:27 AM, preliminary): TRADE, hold 97% QQQ and 3% SGOV.**
+    - 200-day rule: OUT (-1.1% vs $685.56; IN above $692.42).
+    - 12-month rule: IN (+12.0%).
+    - Size: 0.30 / 34.1% = 0.88x. The 97% is the line's current holding (0.97x). 0.88x is within the 0.25x band, so the line is unchanged.
+    - Yahoo was missing the 12-22 close that morning.
+  - **Prop: FAIL, so PROP CLOSED.**
+    - The pick rule chose Topstep 150K with no activation fee. It costs $229 a month, over the $200 budget; Claude Code caught this flaw itself.
+    - The best affordable version (NQ, 50K Standard) lost $14 a month over 2020-12..2026-12 under stress:
+      - payouts in 3 of 73 months, with a longest gap of 37 months;
+      - ahead after 12 months in 8.7% of 1,000 replays (bar 70%);
+      - 93.7% vs random directions (bar 99%).
+    - Reason: at 1 contract, rule A makes about $225 a month at best in real dollars. A $3,000 target takes about a year of fees, and the $2,000 trailing limit ends most accounts first.
+  - **Options quote (nothing bought):**
+    - Same-day QQQ options are on Databento from late 2022: 22 contracts a day (11 strikes, calls and puts).
+    - About $2 for 1-minute bid/ask, or about $500 for 1-minute trade bars, scaled from 4 sample months.
+    - The cheap figure looks wrong, so re-quote both with the same symbols.
+- **Round NEXT24, Step 1 (2026-12-23): data quote; rules fixed before any data (RULES_NEXT24.md):**
+  - **Sharadar Prices:** full history from 1997-12, about 99% free of survivorship bias per Sharadar.
+    - $39 a month: raw files must be deleted within 30 days of cancelling; results may be kept.
+    - $299 a year: the data may be kept.
+  - **Alternatives:** Norgate US Platinum $630 a year (its trial covers 2 years of history). EODHD $19.99 a month (how far back its delisted stocks go is not stated).
+  - **Earnings dates:** EDGAR 8-K items and filing times work back to 2004-10. Filings made during market hours are left out of E1.
+  - **Known limit:** Sharadar has no delisting returns, so a stock that stops trading is sold at its last price.
+  - **Cloud review:**
+    - Recommends the monthly plan with a narrow delete exception (raw Sharadar files only, after a final owner OK), and moving to the yearly plan only if a strategy passes. Trading it would need ongoing data anyway.
+    - Checks added before any data:
+      - a delisting stress: -55% from the last price for held stocks that stop trading and are not marked as acquired (the Nasdaq correction in Shumway and Warther, 1999);
+      - an EDGAR coverage check on 50 random stocks, including delisted ones;
+      - a lessons file.
+  - **What the failures taught (shared with the owner):**
+    - Crowded markets have few edges left: published stock effects faded after 2004 (F27).
+    - Data without dead stocks flatters results (F23).
+    - The costs of the time matter (NEXT22).
+    - Prop rules need fast, steady gains, and rule A makes slow, bumpy ones (NEXT23).
+    - Accounts that take the same trades fail together (NEXT10).
+    - Many tries need a higher bar.
+    - Changing where we look is learning; adjusting a failed rule until it passes is luck.
 
 ## Queue after F23
 
