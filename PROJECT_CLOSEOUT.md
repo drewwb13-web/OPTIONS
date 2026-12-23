@@ -1063,6 +1063,45 @@ Same fills (next-day), dial, route, costs and cash rate for every row.
       - To pass it needs all four: at least +$300 a month after all fees under stress; ahead after 12 months in 70% of 1,000 replays; better than random directions in 99% of runs (stricter, since about 57 prop versions will have been tried); and a fee hole no deeper than 12 months of budget.
       - A fail closes prop for good.
     - Options get a plain summary and a free data quote only.
+- **Owner direction (2026-12-23, later): beat buy and hold.**
+  - The owner says the core is close to buy and hold and wants a higher-return strategy, "not holding back".
+  - **Evidence on trading for a living, shared with the owner:**
+    - Brazil: among people who day traded equity futures for 300+ days (2013-2015, 19,646 people), 97% lost money and 1.1% earned more than the minimum wage (Chague, De-Losso and Giovannetti, 2019).
+    - Taiwan, 1992-2006: under 1% of day traders were predictably profitable after fees (Barber, Lee, Liu and Odean, 2014).
+  - **Already failed in stocks:**
+    - S&P 500 volume-expansion breakouts (F23): 0 of 24; strong before 2016 only from survivorship.
+    - T1-T5: 5 versions.
+    - Seven published anomalies (F27): about nothing after 2004.
+  - **Never tested:**
+    - small caps ($300M-$2B), flagged in F23;
+    - earnings-gap event trades with stops (F35/F36 were planned but never run).
+    - Both were blocked by the lack of survivorship-free data.
+  - **NEXT24 (after NEXT23) – data step first:**
+    - Sharadar prices: $39 a month in the record.
+    - Norgate US Platinum: $630 a year, with a 21-day trial that covers 2 years of history.
+    - Earnings dates come from EDGAR 8-K Item 2.02.
+  - **NEXT24 – the three strategies, fixed in advance, two versions each:**
+    - **E1, earnings gap:**
+      - Entry: the stock opens at least 10% higher on 3x volume and closes in the top half of the day's range.
+      - Stop: the gap day's low.
+      - Exit: a close below the 10-day or the 20-day average.
+    - **E2, quiet-then-breakout:**
+      - The stock is in the top 10% by 3-month gain.
+      - ATR(10) is below 0.75 x ATR(50).
+      - Entry: a close above the 20-day high on 2x volume, while the S&P 500 is above its 200-day average.
+    - **E3, pullback:**
+      - Universe: the top 1,000 stocks by dollar volume.
+      - The stock is above its 200-day average and RSI(2) is below 5.
+      - Entry: a limit order 0.5 ATR below the close.
+      - Exit: a close above the 5-day average, or after 10 days.
+      - The two versions run with and without the market filter.
+  - **How NEXT24 is judged:**
+    - The version is picked on 2004-2014 and judged on 2015-2026, with double slippage.
+    - To pass it must:
+      - beat QQQ buy and hold's return with no deeper worst drop;
+      - beat random entries 99% of the time;
+      - be up in 8 of 12 years, and stay ahead without its best year.
+    - If all three fail, the rulebook gets "STOCK PHASE CLOSED".
 
 ## Queue after F23
 
