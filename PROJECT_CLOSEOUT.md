@@ -1147,6 +1147,12 @@ Same fills (next-day), dial, route, costs and cash rate for every row.
     - Accounts that take the same trades fail together (NEXT10).
     - Many tries need a higher bar.
     - Changing where we look is learning; adjusting a failed rule until it passes is luck.
+- **Sharadar plan check (2026-12-23, from the owner's copy of the pricing page):**
+  - Prices: 5 years $9 a month or $99 a year; 10 years $19 or $199; full history $39 or $299.
+  - Bundle: full history $69 or $499.
+  - The NEXT24 rules pick on 2004-2014, so only full history works (10 years reaches back only to about 2016).
+  - The Prices plan has no corporate-actions table. For the dead-stock stress, "acquired" therefore means EDGAR shows a merger proxy (DEFM14A), a tender-offer response (SC 14D9) or an 8-K Item 5.01 in the 12 months before trading stopped.
+  - Yearly beats monthly after about 8 months ($299 / $39). So: monthly to test, and yearly only if a strategy passes.
 
 ## Queue after F23
 
