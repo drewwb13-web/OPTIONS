@@ -1153,6 +1153,25 @@ Same fills (next-day), dial, route, costs and cash rate for every row.
   - The NEXT24 rules pick on 2004-2014, so only full history works (10 years reaches back only to about 2016).
   - The Prices plan has no corporate-actions table. For the dead-stock stress, "acquired" therefore means EDGAR shows a merger proxy (DEFM14A), a tender-offer response (SC 14D9) or an 8-K Item 5.01 in the 12 months before trading stopped.
   - Yearly beats monthly after about 8 months ($299 / $39). So: monthly to test, and yearly only if a strategy passes.
+- **Data quality and free options (2026-12-24, owner's question):**
+  - **Sharadar Prices:**
+    - Third-party listings confirm 1998 to the present, with delisted stocks included. Sharadar claims it is about 99% survivorship-free.
+    - Limits: no delisting returns (covered by the -55% stress); possible bad ticks; it is not CRSP.
+  - **Free options:**
+    - QuantConnect cloud: survivorship-free US stocks from 1998, about 27,500 including delisted ones. Its security master and universe data are free in the cloud. The data cannot be downloaded, so the code must run on QuantConnect, and free accounts have limits.
+    - Databento EQUS.SUMMARY: consolidated daily bars from 2018. That is too short for the 2004-2014 pick window, and delisted coverage is unconfirmed.
+    - Yahoo and Stooq: no delisted stocks (the F23 trap).
+    - Norgate trial: 2 years of history.
+  - **Plan:**
+    - Sharadar for the main test.
+    - A data check before any strategy runs, with rules fixed now:
+      - raw files are kept untouched;
+      - only impossible rows are fixed, and real crashes stay;
+      - QQQ and SPY are compared with the core's data;
+      - 20 random stock-days are compared with Yahoo;
+      - 10 known delistings must be found: Enron, WorldCom, Bear Stearns, Lehman, Washington Mutual, old GM, Sears, Twitter, SVB and Bed Bath & Beyond. The buyout check must tell the buyouts from the failures, and the old GM must stay separate from the new GM.
+      - The run stops if more than 1% of rows need fixing or fewer than 9 of the 10 are found.
+    - Any pass must be confirmed on QuantConnect's free data (a second, independent vendor) before it counts.
 
 ## Queue after F23
 
