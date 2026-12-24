@@ -1172,6 +1172,12 @@ Same fills (next-day), dial, route, costs and cash rate for every row.
       - 10 known delistings must be found: Enron, WorldCom, Bear Stearns, Lehman, Washington Mutual, old GM, Sears, Twitter, SVB and Bed Bath & Beyond. The buyout check must tell the buyouts from the failures, and the old GM must stay separate from the new GM.
       - The run stops if more than 1% of rows need fixing or fewer than 9 of the 10 are found.
     - Any pass must be confirmed on QuantConnect's free data (a second, independent vendor) before it counts.
+- **Databento for the stock test? No (2026-12-24, owner's question):**
+  - EQUS.SUMMARY daily stock prices are unadjusted. Splits and dividends need the separate adjustment-factor or corporate-action datasets.
+  - The documented history is about 2018 on, with a 2010 backfill unconfirmed. The NEXT24 rules need 2003 on.
+  - Delisted coverage is unconfirmed.
+  - The $125 sign-up credit is one set per team, and only for customers who never had an account. A second account would break the user agreement.
+  - The remaining credit is kept for the QQQ options test and NQ/ES top-ups. Sharadar stays the stock source.
 
 ## Queue after F23
 
