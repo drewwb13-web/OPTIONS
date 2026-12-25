@@ -1178,6 +1178,23 @@ Same fills (next-day), dial, route, costs and cash rate for every row.
   - Delisted coverage is unconfirmed.
   - The $125 sign-up credit is one set per team, and only for customers who never had an account. A second account would break the user agreement.
   - The remaining credit is kept for the QQQ options test and NQ/ES top-ups. Sharadar stays the stock source.
+- **Data plan and hunt queue (2026-12-25, owner's questions):**
+  - **Sharadar Fundamentals and Investors ($39 a month each, full history): not bought.** The SEC gives the same kinds of data for free:
+    - insider transactions (Forms 3/4/5, quarterly data sets; data.gov lists 2006 Q3 first);
+    - financial statements (XBRL data sets from 2009 Q1; companyfacts API with no key);
+    - 13F holdings.
+    - Sharadar's versions are cleaner and go back further. Buy them only if a test needs pre-2009 fundamentals.
+  - **Why Sharadar Prices:** the record listed it for F35/F36 in 2026-10, and NEXT24 Step 1 compared vendors' own pages. It is the cheapest source with all four needs: history to 2003, delisted stocks, adjusted prices, and SEC numbers.
+  - **Hunt queue:**
+    1. NEXT25: E1-E3 and the options test.
+    2. NEXT26: insider buying, in the same paid Sharadar month. Cohen, Malloy and Pomorski (2012) found opportunistic insider trades earned 82 bps a month abnormal (value-weighted, 1986-2007), and routine ones about 0. Their sample ends in 2007, so judge after that.
+    3. Growth filters from the SEC financials, only if E1 or E2 nearly passes.
+    4. QuantConnect re-run of any pass.
+  - **Added to NEXT25 as information only:**
+    - each strategy's monthly correlation with the core 0.30, and its result in the core's 5 worst months;
+    - the mirror of E1 (earnings gaps down 10%+ on 3x volume);
+    - an SEC insider data download for NEXT26.
+  - If E1-E3 all fail, the rulebook gets "E1-E3 CLOSED", not "stock phase closed", so that the insider family stays open.
 
 ## Queue after F23
 
