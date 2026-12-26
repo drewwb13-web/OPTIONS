@@ -1195,6 +1195,21 @@ Same fills (next-day), dial, route, costs and cash rate for every row.
     - the mirror of E1 (earnings gaps down 10%+ on 3x volume);
     - an SEC insider data download for NEXT26.
   - If E1-E3 all fail, the rulebook gets "E1-E3 CLOSED", not "stock phase closed", so that the insider family stays open.
+- **Sharadar free sample (2026-12-26, from the owner's copy of the sample page):**
+  - **What it has:**
+    - every table, but only the 30 Dow stocks, SPY, Berkshire's 13F holdings and the last 5 years;
+    - the Tickers & Metadata and Indicator Descriptions tables in full, covering every active and delisted ticker with its first and last price dates.
+  - **What else the table list shows:**
+    - stock prices come unadjusted, split-adjusted and fully adjusted;
+    - the corporate-actions table includes delisting reasons (the Fundamentals plan);
+    - there are also an S&P 500 constituents table, an insiders table (Forms 3/4/5) and 13F tables.
+  - **Verdict: it cannot run NEXT25.** It has 30 surviving giants, no dead stocks, only 2021-2026, and there is nothing to rank or randomise.
+  - **Use it for a free prep round (NEXT25-PREP):**
+    - From the full ticker table: count dead stocks by year, find the 10 known endings and check that SEC numbers link.
+    - On the sample: check the price types around known splits (NVDA 2024-06, AMZN 2022-06, GOOGL 2022-07, WMT 2024-02) and compare SPY and the 30 stocks with Yahoo.
+    - Build and debug all the code, including the insider pipeline.
+  - **No peeking:** the sample years sit inside the 2015-2026 judging window, so the dry runs report counts only, with no profit numbers.
+  - Buy Prices, Full History, monthly only if the prep says READY.
 
 ## Queue after F23
 
